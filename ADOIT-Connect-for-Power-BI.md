@@ -75,3 +75,14 @@ No additional training in Power BI or ADOIT is needed in order to fully operate 
 [ADOIT Connect for PowerBI 1.0 - Documentation](https://github.com/BOC-Group/ConnectForPowerBI/blob/main/documents/2022.02.14-ADOIT-PowerBI-Version1.0.pdf)
 
 [ADOIT Connect for PowerBI 2.0 - Documentation](https://github.com/BOC-Group/ConnectForPowerBI/blob/main/documents/2022.05.24-ADOIT-PowerBI-2.0.pdf)
+
+## Version Information
+
+* Version 1.0
+  * Update: 14.02.2022
+  * Supported Languages: English
+  * Compatible with: ADOIT 15.0 or higher, PowerBI Desktop 2.9 or higher
+* Version 2.0
+  * Update: 24.05.2022
+  * Supported Languages: English
+  * Compatible with: ADOIT 12.0 or higher, PowerBI Desktop 2.9 or higher
