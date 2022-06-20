@@ -1,4 +1,3 @@
-# ADONIS Connect for Power BI
 ## Analyse your enterprise data. In real-time.
 “ADONIS Connect for Power BI creates clear transparency of your business processes, connected attributes and responsibilities.”
 – BOC Group
