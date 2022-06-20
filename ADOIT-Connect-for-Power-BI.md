@@ -25,9 +25,12 @@ Prepare reports on your Enterprise Architecture portfolio suitable for all stake
 
 ## Core Features
 * Quick Start
-  Use the predefined template and update it with your data.
+ 
+Use the predefined template and update it with your data.
+
 * Personalized Dashboards
-  Quickly and easily change the colors, contents and shapes of your graphics by leveraging the data from your ADOIT repository 
+
+Quickly and easily change the colors, contents and shapes of your graphics by leveraging the data from your ADOIT repository 
   without coding.
 * Live Viewing
   View your ADOIT data in your dashboard in real time.
