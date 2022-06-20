@@ -82,3 +82,7 @@ for ADOIT 15.0 or higher
 * Pre-defined Power BI template to visualize your ADOIT data.
 * Export objects from ADOIT to Power BI.
 * Connect different objects from ADOIT and synchronize those relations.
+
+## Template
+
+[Application Portfolio.pbit](https://github.com/BOC-Group/ConnectForPowerBI/blob/main/templates/Application%20Portfolio.pbit)
