@@ -9,7 +9,7 @@ Welcome to the ConnectForPowerBI wiki!
 * Customize your dashboards to fit your stakeholder’s needs.
 
 #### Publish Dashboards with Data Analysis Results of Your EA Assets
-[[/images/2021.12.03-ADOIT-BI-Benefit-3-1200x675.jpg]]
+[[https://github.com/BOC-Group/ConnectForPowerBI/blob/main/images/2021.12.03-ADOIT-BI-Benefit-3-1200x675.jpg]]
 
 ## Core Features
 
