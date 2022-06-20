@@ -52,10 +52,6 @@ Prepare reports on your process management portfolio suitable for all stakeholde
 * Present your ADONIS data within your company by embedding the report in a familiar environment like Microsoft Teams or PowerPoint.
 * Customize your dashboards to fit all your stakeholders’ needs.
 
-### Publish Dashboards with Data Analysis Results of Your EA Assets
-[[https://github.com/BOC-Group/ConnectForPowerBI/blob/main/images/2021.12.03-ADOIT-BI-Benefit-3-1200x675.jpg]]
-
-
 # Core Features
 
 ## Quick Start
