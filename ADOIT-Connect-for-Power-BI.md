@@ -1,6 +1,3 @@
-Welcome to the ConnectForPowerBI wiki!
-
-# ADOIT Connect for Power BI
 ##Analyse your EA data. In real-time.
 “ADOIT Connect for Power BI allows beginners and experts to create their own dashboards and work flexibly with ADOIT data.”
 – BOC Group
