@@ -24,28 +24,17 @@ Prepare reports on your Enterprise Architecture portfolio suitable for all stake
 * Customize your dashboards to fit your stakeholder’s needs.
 
 ## Core Features
-* Quick Start
- 
+#### Quick Start
 Use the predefined template and update it with your data.
-
-* Personalized Dashboards
-
+#### Personalized Dashboards
 Quickly and easily change the colors, contents and shapes of your graphics by leveraging the data from your ADOIT repository without coding.
-
-* Live Viewing
-
+#### Live Viewing
 View your ADOIT data in your dashboard in real time.
-
-* Dependency Analysis
-
+#### Dependency Analysis
 Take a deeper look at how IT services depend on one another within your current Enterprise Architecture.
-
-* Simple Presentation
-
+#### Simple Presentation
 Present the state of your company data with just one click.
-
-* Seamless Integration
-
+#### Seamless Integration
 Use the ADOIT standard REST API to connect your ADOIT data to Power BI and experience an effortless connection.
 
 ## What Else Should You Know?
