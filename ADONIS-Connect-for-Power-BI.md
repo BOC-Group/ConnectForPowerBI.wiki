@@ -58,4 +58,5 @@ Use the ADONIS standard REST API to connect your ADONIS data to Power BI and exp
 * Connect different objects from ADONIS and synchronize those relations.
 
 ## Template
-[Process Management Portfolio.pbit](https://github.com/BOC-Group/ConnectForPowerBI/blob/main/templates/Process Management Portfolio.pbit)
+
+[Process Management Portfolio.pbit](https://github.com/BOC-Group/ConnectForPowerBI/blob/main/templates/Process%20Management%20Portfolio.pbit)
