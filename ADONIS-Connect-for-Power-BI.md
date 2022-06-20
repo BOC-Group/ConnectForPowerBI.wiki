@@ -23,23 +23,39 @@ Prepare reports on your process management portfolio suitable for all stakeholde
 * Present your ADONIS data within your company by embedding the report in a familiar environment like Microsoft Teams or PowerPoint.
 * Customize your dashboards to fit all your stakeholders’ needs.
 
-# Core Features
-
-## Quick Start
+## Core Features
+#### Quick Start
 Use the predefined template and update it with your data.
-
-## Personalized Dashboards
+#### Personalized Dashboards
 Quickly and easily change the colors, contents and shapes of your graphics by leveraging the data from your ADONIS repository without coding.
-
-## Live Viewing
+#### Live Viewing
 View your ADONIS data in your dashboard in real time.
-
-## Dependency Analysis
+#### Dependency Analysis
 Take a deeper look at how your processes and objects depend on one another within your current BPM.
-
-## Simple Presentation
+#### Simple Presentation
 Present the state of your company data with just one click.
-
-## Seamless Integration
+#### Seamless Integration
 Use the ADONIS standard REST API to connect your ADONIS data to Power BI and experience an effortless connection.
 
+## What Else Should You Know?
+
+
+## Documentation
+[ADONIS Connect for PowerBI 1.0 - Documentation](https://github.com/BOC-Group/ConnectForPowerBI/blob/main/documents/2022.02.14-ADONIS-PowerBI-Version1.0.pdf)
+
+[ADONIS Connect for PowerBI 2.0 - Documentation](https://github.com/BOC-Group/ConnectForPowerBI/blob/main/documents/2022.05.24-ADONIS-PowerBI-2.0.pdf)
+
+## Version Information
+
+* Version 1.0
+  * Update: 15.10.2021
+  * Supported Languages: English
+  * Compatible with: ADONIS 11.0 or higher, PowerBI Desktop 2.9 or higher
+
+## Features
+* Pre-defined Power BI template to visualize your ADONIS data.
+* Export objects from ADONIS to Power BI.
+* Connect different objects from ADONIS and synchronize those relations.
+
+## Template
+[Process Management Portfolio.pbit](https://github.com/BOC-Group/ConnectForPowerBI/blob/main/templates/Process Management Portfolio.pbit)
