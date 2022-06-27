@@ -1,13 +1,11 @@
 Welcome to the ConnectForPowerBI wiki!
 
 # ConnectForPowerBI
-Templates to connect ADONIS and ADOIT with PowerBI
+Templates to connect ADOIT with PowerBI
 
-Connect for Power BI allows beginners and experts to create their own dashboards and work flexibly with ADOIT/ADONIS data.
+Connect for Power BI allows beginners and experts to create their own dashboards and work flexibly with ADOIT data.
 
 **[ADOIT Connect for Power BI](https://github.com/BOC-Group/ConnectForPowerBI/wiki/ADOIT-Connect-for-Power-BI)**
-
-**[ADONIS Connect for Power BI](https://github.com/BOC-Group/ConnectForPowerBI/wiki/ADONIS-Connect-for-Power-BI)**
 
 # Features
 * Pre-defined Power BI template to visualize your ADOIT data.
@@ -21,6 +19,5 @@ Connect for Power BI allows beginners and experts to create their own dashboards
 * Supported Languages: English
 * Compatibility
   * ADOIT 12.0 or higher
-  * ADONIS 11.0 or higher
   * PowerBI Desktop 2.9 or higher
 * Support: Corrective
