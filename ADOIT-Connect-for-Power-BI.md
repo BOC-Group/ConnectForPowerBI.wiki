@@ -66,9 +66,10 @@ ADOIT Connect for Power BI consists of a predefined free template for Power BI t
 No additional training in Power BI or ADOIT is needed in order to fully operate the service.
 
 ## Documentation
-[ADOIT Connect for PowerBI 1.0 - Documentation](https://github.com/BOC-Group/ConnectForPowerBI/blob/main/documents/2022.02.14-ADOIT-PowerBI-Version1.0.pdf)
+[ADOIT Connect for PowerBI 1.0 - Documentation](https://github.com/BOC-Group/ConnectForPowerBI/blob/main/documents/2021.11.17-ADOIT-PowerBI-Version1.0.pdf)
 
-[ADOIT Connect for PowerBI 2.0 - Documentation](https://github.com/BOC-Group/ConnectForPowerBI/blob/main/documents/2022.05.24-ADOIT-PowerBI-2.0.pdf)
+
+[ADOIT Connect for PowerBI 2.0 - Documentation](https://github.com/BOC-Group/ConnectForPowerBI/blob/main/documents/2022.11.17-ADOIT-PowerBI%202.0.pdf)
 for ADOIT 15.0 or higher
 
 ## Version Information
