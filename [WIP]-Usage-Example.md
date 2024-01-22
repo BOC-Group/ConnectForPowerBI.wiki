@@ -25,7 +25,9 @@ let
 in
     Source
 ```
-This will every object of type "Application Component" with the attributes "Name" and "Business Fit" into PowerBI.
+This will every object of type "Application Component" with the attributes "Name" and "Business Fit" into PowerBI. If you chose to authenticate you might receive this warning: 
+![Wiki 3](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/7ad76de9-6c59-420e-83b9-e00cce124275)
+If that's the case, click on "Edit Credentials", select "Basic" in the list on the left and enter your basic auth credentials (ADOIT user credentials) followed by a click on "Connect".
 
 Create a second query, name it "Capabilities" and paste the following code into the advanced editor.
 ```
