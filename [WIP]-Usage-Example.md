@@ -88,39 +88,45 @@ Great job on loading your ADOIT data into PowerBI! Next, we'll connect the dots 
 And that’s it! You've successfully established relationships between your tables in PowerBI. This needs to be done everytime you add new data from ADOIT.
 
 
-## Create a Report — Analyze your Data
-Now you're able to start to analyze your data. For this, go back to the “Report view”.
+## Crafting a Report – Dive into Your Data
 
-### Pie Chart, Application Components with Attribute Business Fit
-To create a new Pie Chart, select it from the list of visualizations at the right-hand side. Afterwards, expand “Application Component” at the “Data” panel, and drag and drop the “Business fit” attribute onto the “Legend” data field.
+You've set up everything perfectly, and now it's time to explore your data in PowerBI! Let's create some insightful visualizations:
 
-![Wiki 6](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/6884d26f-e5cc-480d-ba89-3e979fe81da8)
+### Crafting a Pie Chart for Application Components Based on Business Fit
+1. **Start with a Pie Chart**: Head over to the visualization options on the right-hand side and select the Pie Chart.
+2. **Add Data to the Chart**: In the “Data” panel, find and expand “Application Component”. Then, drag the “Business fit” attribute to the “Legend” area of the chart.
 
-Follow that up by dragging the “Name” attribute on to the “Values” data field. You should now have a complete Pie Chart.
+   ![Pie Chart Data Setup](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/6884d26f-e5cc-480d-ba89-3e979fe81da8)
 
-The last thing left to change is the name of the Pie Chart. For this, select the chart again if it's not selected anymore, and right click “Count of Name” in the “Values” list. Follow that up by a clicking on “Rename for this visual” and change the name to “Count of Application Components” or just “Application Components”. If you followed all of these steps correctly, you should end up with this visualization. 
+3. **Further Detailing**: Next, drag the “Name” attribute to the “Values” area. Your Pie Chart should now be populated with data.
+4. **Customize the Title**: If you wish to change the chart title, right-click on “Count of Name” in the “Values” list, select “Rename for this visual”, and rename it to something like “Count of Application Components” or simply “Application Components”.
 
-![Wiki 7](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/f7f8c820-3f6e-4f0a-b3ab-d3dc0e7e65a3)
+   Your Pie Chart is now complete and should look like this:
 
-### Table, Application Components connected to Capabilities via “Realization”
-Start by creating a new matrix visual. Select it, and drag the “Name” attribute from “Application Component” and from “Capability” to the “Row” data field of the matrix.
+   ![Completed Pie Chart](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/f7f8c820-3f6e-4f0a-b3ab-d3dc0e7e65a3)
 
-![Wiki 8](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/1ce61f1c-37eb-45e6-b83a-277427ef47c9)
+### Creating a Table Showing Application Components and Capabilities Connection
+1. **Initiate with a Matrix Visual**: First, choose the matrix visual from the visualizations panel.
+2. **Populate the Matrix**: Drag the “Name” attribute from both “Application Component” and “Capability” into the “Row” data field of the matrix.
 
-Rename them for this visual to “Application Component” and “Capability”.
-Follow that up by a clicking on the “Format Visual”-Icon, go to “Row headers” → “Options” and disable “Stepped layout”.
+   ![Matrix Data Setup](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/1ce61f1c-37eb-45e6-b83a-277427ef47c9)
 
-![Wiki 9](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/2a01e68f-e390-473b-b0da-ff2d0eb8ba4a)
+3. **Rename for Clarity**: Right-click on each “Name” in your matrix and rename them for clarity to “Application Component” and “Capability” respectively.
+4. **Adjust the Layout**: Click on the “Format Visual” icon, navigate to “Row headers” → “Options”, and turn off “Stepped layout” to achieve the clean look.
 
-Afterwards, expand the columns as shown in this screenshot.
+   ![Adjusting Matrix Layout](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/2a01e68f-e390-473b-b0da-ff2d0eb8ba4a)
 
-![Wiki 10](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/77ef33a6-1e3a-4b6a-911a-d80e4cbaf7ce)
+5. **Expand Columns as Needed**: Finally, adjust your columns to clearly display the information, as shown in this example:
 
-If you followed all of these steps correctly, you should have a matrix that resembles this one:
+   ![Column Expansion](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/77ef33a6-1e3a-4b6a-911a-d80e4cbaf7ce)
 
-![Wiki 11](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/e68193ad-1c59-4494-b70d-bf30629031be)
+   Your matrix is now ready and should resemble this:
 
-### Conclusion and Additional Resources
+   ![Completed Matrix](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/e68193ad-1c59-4494-b70d-bf30629031be)
+
+There you have it! You've successfully created a Pie Chart and a Matrix in PowerBI to beautifully visualize and analyze your ADOIT data.
+
+## Conclusion and Additional Resources
 
 You've now learned how to configure, load data, and create visual relationships and reports in PowerBI. For further assistance, you can download a complete example from [here](this link).
 
