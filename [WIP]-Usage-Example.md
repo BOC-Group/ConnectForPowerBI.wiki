@@ -80,8 +80,26 @@ The last thing left to change is the name of the Pie Chart. For this, select the
 
 ![Wiki 7](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/f7f8c820-3f6e-4f0a-b3ab-d3dc0e7e65a3)
 
+### Table, Application Components connected to Capabilities via “Realization”
+Start by creating a new matrix visual. Select it, and drag the “Name” attribute from “Application Component” and from “Capability” to the “Row” data field of the matrix.
 
+![Wiki 8](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/1ce61f1c-37eb-45e6-b83a-277427ef47c9)
 
- 
+Rename them for this visual to “Application Component” and “Capability”.
+Follow that up by a clicking on the “Format Visual”-Icon, go to “Row headers” → “Options” and disable “Stepped layout”.
+
+![Wiki 9](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/2a01e68f-e390-473b-b0da-ff2d0eb8ba4a)
+
+Afterwards, expand the columns as shown in this screenshot.
+
+![Wiki 10](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/77ef33a6-1e3a-4b6a-911a-d80e4cbaf7ce)
+
+If you followed all of these steps correctly, you should have a matrix that resembles this one:
+
+![Wiki 11](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/e68193ad-1c59-4494-b70d-bf30629031be)
+
+## Download
+You can also download the whole example here. [TODO: LINK]
+
  
 
