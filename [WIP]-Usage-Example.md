@@ -17,8 +17,31 @@ After you validated your inputs, please click the “Load” button at the botto
 
 ## Loading data from ADOIT
 
-To start loading data from ADOIT, please click the "Transform data" button in the "Home" tab at the top. A new window with several queries on the left-hand side will open up. At the top of the queries, you'll find an example query named "Examples". You can click on it, followed buy a click on "Advanced" editor in the "Home" tab to see its content.
-In the following every of the functions you have an example for will be explained.
+To start loading data from ADOIT, please click the "Transform data" button in the "Home" tab at the top. A new window with several queries on the left-hand side will open up. At the top of the queries, you'll find an example query named "Examples". You can click on it, followed buy a click on "Advanced" editor in the "Home" tab to see its content. You can find a detailed explanation of [every function on this page.](https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BWIP%5D-Functions)
+Close the advanced editor and create a new, blank query. For this example to work, we require Application Components as well as Capabilities. So paste the following code inside the advanced editor and rename the query to "Application Component". 
+`
+let
+    Source = getObject("C_APPLICATION_COMPONENT", {"NAME", "A_BUSINESS_FITNESS"}, {})
+in
+    Source
+`
+This will every object of type "Application Component" with the attributes "Name" and "Business Fit" into PowerBI.
+
+Create a second query, name it "Capabilities" and paste the following code into the advanced editor.
+`
+let
+    Source = getObject("C_CAPABILITY", {"NAME"}, {})
+in
+    Source
+`
+
+At last, create a third query named "ApplComp_Capability" and paste the following code into the advanced editor:
+`
+let
+    Source = getRelationTable("C_APPLICATION_COMPONENT", "RC_REALIZATION", "C_CAPABILITY")
+in
+    Source
+`
 
  
  
