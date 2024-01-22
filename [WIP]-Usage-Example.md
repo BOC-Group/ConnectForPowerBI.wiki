@@ -2,7 +2,7 @@ Welcome to our comprehensive guide designed to help you navigate and utilize Con
 
 ![Wiki 1](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/e921c85f-b76b-4149-822c-0841a4aff69b)
 
-## Initial Configuration of the Template
+## 1. Initial Configuration of the Template
 Please open the downloaded .pbit file. You will be presented with the following screen, where you have to add a few parameters to make the template work.
 
 ![Wiki 2](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/92bd281d-852a-4539-b149-814d4cb704bd)
@@ -16,7 +16,7 @@ Please open the downloaded .pbit file. You will be presented with the following 
    - OAuthSecret: Provide the secret from the ADOIT web admin page.
 5. Click “Load” to validate and apply your settings.min page.
 
-## Loading data from ADOIT
+## 2. Loading data from ADOIT
 
 To import your first data from ADOIT into PowerBI follow these simple steps:
 Welcome to the simple guide for importing data from ADOIT into PowerBI! Let's get started:
@@ -64,7 +64,7 @@ Welcome to the simple guide for importing data from ADOIT into PowerBI! Let's ge
 
 7. **Save Your Work**: To finish, click “Close & Apply” in the top-left corner. This saves all your queries and imports the data into PowerBI.
 
-## Create Relations
+## 3. Create Relations
 Great job on loading your ADOIT data into PowerBI! Next, we'll connect the dots by establishing relationships between your tables. Here's how you can easily do it:
 
 1. **Start in Model View**: On the left side of your PowerBI interface, click on “Model view”. This is where the magic of creating relationships between tables happens.
@@ -88,7 +88,7 @@ Great job on loading your ADOIT data into PowerBI! Next, we'll connect the dots 
 And that’s it! You've successfully established relationships between your tables in PowerBI. This needs to be done everytime you add new data from ADOIT.
 
 
-## Crafting a Report – Dive into Your Data
+## 4. Crafting a Report – Dive into Your Data
 
 You've set up everything perfectly, and now it's time to explore your data in PowerBI! Let's create some insightful visualizations:
 
@@ -126,7 +126,7 @@ You've set up everything perfectly, and now it's time to explore your data in Po
 
 There you have it! You've successfully created a Pie Chart and a Matrix in PowerBI to beautifully visualize and analyze your ADOIT data.
 
-## Conclusion and Additional Resources
+## 5. Conclusion and Additional Resources
 
 You've now learned how to configure, load data, and create visual relationships and reports in PowerBI. For further assistance, you can download a complete example from [here](this link).
 
