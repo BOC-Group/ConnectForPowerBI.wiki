@@ -1,21 +1,20 @@
-In the following article, you'll get a brief introduction about how to use ConnectForPowerBI and PowerBI itself, resulting in the Report you see below. This guide expects that you can already connect to ADOIT using one of the supported rest methods. If you cannot or are unsure about this, please look at [Rest Configuration](https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BWIP%5D-Rest-configuration).
+Welcome to our comprehensive guide designed to help you navigate and utilize ConnectForPowerBI and PowerBI effectively. This step-by-step manual is crafted especially for those new to these tools, providing clear instructions to assist you in generating reports similar to the one illustrated below. Before diving in, ensure you can connect to ADOIT using one of the supported REST methods. If you're uncertain about this process, please consult the [Rest Configuration](https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BWIP%5D-Rest-configuration) guide for more information.
 
 ![Wiki 1](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/e921c85f-b76b-4149-822c-0841a4aff69b)
 
-## Opening configuration of the template
+## Initial Configuration of the Template
 Please open the downloaded .pbit file. You will be presented with the following screen, where you have to add a few parameters to make the template work.
 
 ![Wiki 2](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/92bd281d-852a-4539-b149-814d4cb704bd)
 
-1. Language — please select your desired data language
-2. REST Base URL — Insert the url of your ADOIT instance, but remove everything after the last “/“. E.g. https://demo.boc-cloud.com/auth.view -> https://demo.boc-cloud.com/
-3. Repository Index — Choose the repository to select your data from. If you don't have to choose a repository after logging into ADOIT then simply enter a 1. If you can select repositories, assign numbers to your list starting at one and enter the corresponding index in this field.
-4. Use OAuth? — If you want to use Basic Authentication as your connection method, leave this field at false and all the following fields empty. If you want to use OAuth instead, change the value to true.
-5. OAuthScope — The name of the scope as defined in the ADOIT admin toolkit. 
-6. OAuthID — The ID of the OAuth flow as defined in the ADOIT web admin page.
-7. OAuthSecret — The secret of the OAuth flow as defined in the ADOIT web admin page.
-
-After you validated your inputs, please click the “Load” button at the bottom right.
+1. **Language Selection**: Choose the language for your data.
+2. **REST Base URL**: Enter the URL of your ADOIT instance, omitting everything after the last “/”. For example, convert `https://demo.boc-cloud.com/auth.view` to `https://demo.boc-cloud.com/`.
+3. **Repository Index**: Select the repository from which you wish to draw data. If you do not typically choose a repository after logging into ADOIT, enter '1'. Otherwise, number your repositories starting from '1' and enter the corresponding index.
+4. **OAuth Authentication (Optional)**: For Basic Authentication, set this to 'false' and leave subsequent fields empty. For OAuth, set to 'true' and fill in the following:
+   - OAuthScope: Specify the scope name as defined in the ADOIT admin toolkit.
+   - OAuthID: Enter the ID from the ADOIT web admin page.
+   - OAuthSecret: Provide the secret from the ADOIT web admin page.
+5. Click “Load” to validate and apply your settings.min page.
 
 ## Loading data from ADOIT
 
@@ -98,8 +97,9 @@ If you followed all of these steps correctly, you should have a matrix that rese
 
 ![Wiki 11](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/e68193ad-1c59-4494-b70d-bf30629031be)
 
-## Download
-You can also download the whole example here. [TODO: LINK]
+### Conclusion and Additional Resources
+
+You've now learned how to configure, load data, and create visual relationships and reports in PowerBI. For further assistance, you can download a complete example from [here](this link).
 
  
 
