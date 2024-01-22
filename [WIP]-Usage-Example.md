@@ -65,16 +65,27 @@ Welcome to the simple guide for importing data from ADOIT into PowerBI! Let's ge
 7. **Save Your Work**: To finish, click “Close & Apply” in the top-left corner. This saves all your queries and imports the data into PowerBI.
 
 ## Create Relations
-To get the full usage from our now loaded data, we need to draw relations between our tables. Select the “Model view” on the left hand side to start creating those.
+Great job on loading your ADOIT data into PowerBI! Next, we'll connect the dots by establishing relationships between your tables. Here's how you can easily do it:
 
-![Wiki 4](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/8359948e-595f-4ada-a0b6-973f953fd2c0)
+1. **Start in Model View**: On the left side of your PowerBI interface, click on “Model view”. This is where the magic of creating relationships between tables happens.
 
-Now click on “Manage relationships” in the home tab at the top. Here you will see all of your relations in a table. WE now want to create a relation between our Apllication Components and Capabilities.
-To do this, start by clicking the “New” button to create a new relation. Select “Application Component” in the top selector, and click its “ID” column. The ID column should now be highlighted. Select “ApplComp_Capability” in the bottom select, also click on the “Appplication Component” column. 
+   ![Model View Example](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/8359948e-595f-4ada-a0b6-973f953fd2c0)
 
-You should now be able to click “OK” to save your new relation. After connect your Capabilities the same way. You should end up with this table.
+2. **Manage Relationships**: At the top of your screen, in the “Home” tab, you'll find the “Manage relationships” button. Click it to see all existing relations displayed in a table.
 
-![Wiki 5](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/63e56e08-1af1-47a3-a3a4-9a4e95308661)
+3. **Create New Relationship**: Now, it's time to link your Application Components with Capabilities. Click on the “New” button to start a new relationship. Here’s how:
+   - In the top selector, choose “Application Component” and click on its “ID” column. This will highlight the “ID” column.
+   - Then, in the bottom selector, pick “ApplComp_Capability” and click on the “Application Component” column.
+
+4. **Save the Relationship**: After these selections, you can click “OK” to save your newly created relationship. 
+
+5. **Connect Capabilities**: Follow a similar process to connect your Capabilities. This will ensure that all your data is interlinked properly.
+
+6. **Final View**: Once you've created these relationships, your table should look something like this:
+
+    ![Final Relationship Table](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/63e56e08-1af1-47a3-a3a4-9a4e95308661)
+
+And that’s it! You've successfully established relationships between your tables in PowerBI. This needs to be done everytime you add new data from ADOIT.
 
 
 ## Create a Report — Analyze your Data
