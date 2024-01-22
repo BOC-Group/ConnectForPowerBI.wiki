@@ -23,7 +23,7 @@ Welcome to the simple guide for importing data from ADOIT into PowerBI! Let's ge
 
 1. **Begin the Process**: First, find the “Transform data” button in the “Home” tab, located at the top of your screen, and click it. This will open a new window where you'll see a list of queries on the left side.
 
-2. **Explore an Example Query**: To understand how queries work, there's an “Examples” query at the top of the list. Click on it and then open the “Advanced” editor in the “Home” tab. Here, you can see the query’s details and get a thorough explanation of all functions at this [helpful link](https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BWIP%5D-Functions).
+2. **Explore an Example Query**: To understand how queries work, there's an “Examples” query at the top of the list. Click on it and then open the “Advanced” editor in the “Home” tab. Here, you can see the query’s details and get a thorough explanation of all functions at chapter "[Functions](https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BWIP%5D-Functions)](https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BWIP%5D-Functions)".
 
 3. **Create Your First Query**: Close the advanced editor and start a new, blank query. For this tutorial, we'll focus on Application Components and Capabilities. Copy and paste the code below into the advanced editor and rename the query to “Application Component”:
 
