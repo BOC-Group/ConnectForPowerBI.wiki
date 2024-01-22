@@ -28,20 +28,21 @@ in
 This will every object of type "Application Component" with the attributes "Name" and "Business Fit" into PowerBI.
 
 Create a second query, name it "Capabilities" and paste the following code into the advanced editor.
-`
+```
 let
     Source = getObject("C_CAPABILITY", {"NAME"}, {})
 in
     Source
-`
+```
 
 At last, create a third query named "ApplComp_Capability" and paste the following code into the advanced editor:
-`
+```
 let
     Source = getRelationTable("C_APPLICATION_COMPONENT", "RC_REALIZATION", "C_CAPABILITY")
 in
     Source
-`
+```
+
 
  
  
