@@ -42,6 +42,7 @@ let
 in
     Source
 ```
+The last query should create a table consisting of ID pairs of Application Components and Capabilities that are connected via the “Realization” relation
 
 
  
