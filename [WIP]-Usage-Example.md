@@ -22,28 +22,6 @@ After you validated your inputs, please click the “Load” button at the botto
 To start loading data from ADOIT, please click the "Transform data" button in the "Home" tab at the top. A new window with several queries on the left-hand side will open up. At the top of the queries, you'll find an example query named "Examples". You can click on it, followed buy a click on "Advanced" editor in the "Home" tab to see its content.
 In the following every of the functions you have an example for will be explained.
 
-### getObject(objectName as text, langIndependentAttributes as list, langDependentAttributes as list)
-This function allows you to request one type of Object from ADOIT just like you would by searching in ADOIT. Relation attributes will be resolved to IDs of the recipients. 
-
-1. objectName — Language independent name of your object. E.g. "C_APPLICATION_COMPONENT" to request "Application Components"
-2. langIndependentAttributes — A list of language independent attribute names to request with the object. E.g {"NAME", "A_DESCRIPTION"} to request the name and description attribute. You can leave the list empty ({}) to request every attribute but doing so will possibly result in extraordinary long processing times from PowerBI, so its best practice to only request attributes needed for reports.
-3. langDependentAttributes — A list of language dependent attributes to request with the object. E.g {"Name", "Description"} to request the name and description attribute. Putting any entries into this list will almost always result in extraordinary long processing times from PowerBI, so its best practice to leave it empty and use langIndependentAttributes instead.
-
-
-### getObjectWithName(objectName as text, langIndependentAttributes as list, langDependentAttributes as list)
-This function allows you to request one type of Object from ADOIT just like you would by searching in ADOIT. Relation attributes will be resolved to the names of the recipients. If a relation has 2 or more endpoints, the line will be duplicated by PowerBI automatically, to allow for relations on PowerBI.
-
-1. objectName — Language independent name of your object. E.g. "C_APPLICATION_COMPONENT" to request "Application Components"
-2. langIndependentAttributes — A list of language independent attribute names to request with the object. E.g {"NAME", "A_DESCRIPTION"} to request the name and description attribute. You can leave the list empty ({}) to request every attribute but doing so will possibly result in extraordinary long processing times from PowerBI, so its best practice to only request attributes needed for reports.
-3. langDependentAttributes — A list of language dependent attributes to request with the object. E.g {"Name", "Description"} to request the name and description attribute. Putting any entries into this list will almost always result in extraordinary long processing times from PowerBI, so its best practice to leave it empty and use langIndependentAttributes instead.
-
-
-### getObjectWithNameDelimiter(objectName as text, langIndependentAttributes as list, langDependentAttributes as list, optional delimiter as text)
-This function allows you to request one type of Object from ADOIT just like you would by searching in ADOIT. Relation attributes will be resolved to the names of the recipients. If a relation has 2 or more endpoints, all the names will be placed into one string, separated by the function attribute "delimiter" .
-
-1. objectName — Language independant name of your object. E.g. "C_APPLICATION_COMPONENT" to request "Application Components"
-2. langIndependentAttributes — A list of language independent attribute names to request with the object. E.g {"NAME", "A_DESCRIPTION"} to request the name and description attribute. You can leave the list empty ({}) to request every attribute but doing so will possibly result in extraordinary long processing times from PowerBI, so its best practice to only request attributes needed for reports.
-3. langDependentAttributes — A list of language dependent attributes to request with the object. E.g {"Name", "Description"} to request the name and description attribute. Putting any entries into this list will almost always result in extraordinary long processing times from PowerBI, so its best practice to leave it empty and use langIndependentAttributes instead.
-4. (optional) delimiter — A optional delimiter to seperate names of relation endpoints.
+ 
  
 
