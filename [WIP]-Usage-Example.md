@@ -30,7 +30,7 @@ This will every object of type "Application Component" with the attributes "Name
 
 If that's the case, click on "Edit Credentials", select "Basic" in the list on the left and enter your basic auth credentials (ADOIT user credentials) followed by a click on "Connect".
 
-Create a second query, name it "Capabilities" and paste the following code into the advanced editor.
+Create a second query, name it "Capability" and paste the following code into the advanced editor.
 ```
 let
     Source = getObject("C_CAPABILITY", {"NAME"}, {})
