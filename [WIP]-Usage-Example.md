@@ -18,39 +18,51 @@ Please open the downloaded .pbit file. You will be presented with the following 
 
 ## Loading data from ADOIT
 
-To start loading data from ADOIT, please click the “Transform data” button in the “Home” tab at the top. A new window with several queries on the left-hand side will open up. At the top of the queries, you'll find an example query named “Examples”. You can click on it, followed buy a click on “Advanced” editor in the “Home” tab to see its content. You can find a detailed explanation of [every function on this page.](https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BWIP%5D-Functions)
-Close the advanced editor and create a new, blank query. For this example to work, we require Application Components as well as Capabilities. So paste the following code inside the advanced editor and rename the query to “Application Component”. 
-```
-let
-    Source = getObject("C_APPLICATION_COMPONENT", {"NAME", "A_BUSINESS_FITNESS"}, {})
-in
-    Source
-```
-This will every object of type “Application Component” with the attributes “Name” and “Business Fit” into PowerBI. If you chose to authenticate you might receive this warning: 
+To import your first data from ADOIT into PowerBI follow these simple steps:
+Welcome to the simple guide for importing data from ADOIT into PowerBI! Let's get started:
 
-![Wiki 3](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/7ad76de9-6c59-420e-83b9-e00cce124275)
+1. **Begin the Process**: First, find the “Transform data” button in the “Home” tab, located at the top of your screen, and click it. This will open a new window where you'll see a list of queries on the left side.
 
-If that's the case, click on “Edit Credentials”, select “Basic” in the list on the left and enter your basic auth credentials (ADOIT user credentials) followed by a click on “Connect”.
+2. **Explore an Example Query**: To understand how queries work, there's an “Examples” query at the top of the list. Click on it and then open the “Advanced” editor in the “Home” tab. Here, you can see the query’s details and get a thorough explanation of all functions at this [helpful link](https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BWIP%5D-Functions).
 
-Create a second query, name it “Capability” and paste the following code into the advanced editor.
-```
-let
-    Source = getObject("C_CAPABILITY", {"NAME"}, {})
-in
-    Source
-```
+3. **Create Your First Query**: Close the advanced editor and start a new, blank query. For this tutorial, we'll focus on Application Components and Capabilities. Copy and paste the code below into the advanced editor and rename the query to “Application Component”:
 
-At last, create a third query named “ApplComp_Capability” and paste the following code into the advanced editor:
-```
-let
-    Source = getRelationTable("C_APPLICATION_COMPONENT", "RC_REALIZATION", "C_CAPABILITY")
-in
-    Source
-```
-The last query should create a table consisting of ID pairs of Application Components and Capabilities that are connected via the “Realization” relation
+    ```
+    let
+        Source = getObject("C_APPLICATION_COMPONENT", {"NAME", "A_BUSINESS_FITNESS"}, {})
+    in
+        Source
+    ```
 
+   This code will load every “Application Component” object with the “Name” and “Business Fit” attributes into PowerBI.
 
-Afterwards, click “Close & Apply” in the top-left corner to save your work.
+4. **Authentication Warning**: If you have authentication enabled, you might see a warning like this:
+
+    ![Authentication Warning](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/7ad76de9-6c59-420e-83b9-e00cce124275)
+
+    Simply click on “Edit Credentials”, choose “Basic” from the list on the left, and enter your ADOIT user credentials, followed by clicking “Connect”.
+
+5. **Add a Second Query**: Now, create another query named “Capability”. Paste the following code into the advanced editor:
+
+    ```
+    let
+        Source = getObject("C_CAPABILITY", {"NAME"}, {})
+    in
+        Source
+    ```
+
+6. **Link Application Components and Capabilities**: Finally, make a third query called “ApplComp_Capability” and use this code:
+
+    ```
+    let
+        Source = getRelationTable("C_APPLICATION_COMPONENT", "RC_REALIZATION", "C_CAPABILITY")
+    in
+        Source
+    ```
+
+    This will create a table showing pairs of IDs for Application Components and Capabilities connected through the “Realization” relation.
+
+7. **Save Your Work**: To finish, click “Close & Apply” in the top-left corner. This saves all your queries and imports the data into PowerBI.
 
 ## Create Relations
 To get the full usage from our now loaded data, we need to draw relations between our tables. Select the “Model view” on the left hand side to start creating those.
