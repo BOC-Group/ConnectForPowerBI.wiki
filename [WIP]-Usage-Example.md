@@ -18,6 +18,10 @@ Please open the downloaded .pbit file. You will be presented with the following 
 
 ## 2. Loading data from ADOIT
 
+There are 2 ways to load data from ADOIT. The first one is easier to execute but doesn't allow you to refresh the data from PowerBI Service (web based variant of PowerBI). So if you intend to publish your result and want to **refresh** them from PowerBI Service, then you'd need to follow the instructions from the second variant.
+
+### Variant 1: Using normal functions (local refresh only)
+
 To import your first data from ADOIT into PowerBI follow these simple steps:
 Welcome to the simple guide for importing data from ADOIT into PowerBI! Let's get started:
 
@@ -63,6 +67,9 @@ Welcome to the simple guide for importing data from ADOIT into PowerBI! Let's ge
     This will create a table showing pairs of IDs for Application Components and Capabilities connected through the “Realization” relation.
 
 7. **Save Your Work**: To finish, click “Close & Apply” in the top-left corner. This saves all your queries and imports the data into PowerBI.
+
+### Variant 2: Using generator functions (local & cloud refresh)
+
 
 ## 3. Create Relations
 Great job on loading your ADOIT data into PowerBI! Next, we'll connect the dots by establishing relationships between your tables. Here's how you can easily do it:
