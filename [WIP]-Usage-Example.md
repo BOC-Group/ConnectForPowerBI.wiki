@@ -72,7 +72,8 @@ To import your first data from ADOIT into PowerBI follow these simple steps:
 
 1. Follow steps 1&2 of variant 1!
 
-2. Instead of creating queries as described in step 3 of variant 1 you have to choose a generator function on the left side under the folder "Generator". For this step, we'll choose the getObject function. After clicking it you'll be presented with a screen where you need to put your parameters into. The "objectName" is "C_APPLICATION_COMPONENT" and "langIndependentAttributes" should have the value "NAME,A_BUSINESS_FITNESS". "langDependentAttributes" is left to be empty.  
+2. Instead of creating queries as described in step 3 of variant 1 you have to choose a generator function on the left side under the folder "Generator". For this step, we'll choose the getObject function. After clicking it you'll be presented with a screen where you need to put your parameters into. The "objectName" is "C_APPLICATION_COMPONENT" and "langIndependentAttributes" should have the value "NAME,A_BUSINESS_FITNESS". "langDependentAttributes" is left to be empty. Afterwards, click "Invoke".
+![Generator Function](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/5a041e16-42db-4960-89e9-8e87565f9e79)
 
 
 ## 3. Create Relations
