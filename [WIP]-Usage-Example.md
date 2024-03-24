@@ -23,7 +23,6 @@ There are 2 ways to load data from ADOIT. The first one is easier to execute but
 ### Variant 1: Using normal functions (local refresh only)
 
 To import your first data from ADOIT into PowerBI follow these simple steps:
-Welcome to the simple guide for importing data from ADOIT into PowerBI! Let's get started:
 
 1. **Begin the Process**: First, find the “Transform data” button in the “Home” tab, located at the top of your screen, and click it. This will open a new window where you'll see a list of queries on the left side.
 
@@ -69,6 +68,11 @@ Welcome to the simple guide for importing data from ADOIT into PowerBI! Let's ge
 7. **Save Your Work**: To finish, click “Close & Apply” in the top-left corner. This saves all your queries and imports the data into PowerBI.
 
 ### Variant 2: Using generator functions (local & cloud refresh)
+To import your first data from ADOIT into PowerBI follow these simple steps:
+
+1. Follow steps 1&2 of variant 1!
+
+2. Instead of creating queries as described in step 3 of variant 1 you have to choose a generator function on the left side under the folder "Generator". For this step, we'll choose the getObject function. After clicking it you'll be presented with a screen where you need to put your parameters into. The "objectName" is "C_APPLICATION_COMPONENT" and "langIndependentAttributes" should have the value "NAME,A_BUSINESS_FITNESS". "langDependentAttributes" is left to be empty.  
 
 
 ## 3. Create Relations
