@@ -68,17 +68,17 @@ To import your first data from ADOIT into PowerBI follow these simple steps:
 7. **Save Your Work**: To finish, click “Close & Apply” in the top-left corner. This saves all your queries and imports the data into PowerBI.
 
 ### Variant 2: Using generator functions (local & cloud refresh)
-To import your first data from ADOIT into PowerBI follow these simple steps:
+To import your first data from ADOIT into PowerBI while enabling both local and cloud refresh, proceed as follows:
 
-1. Follow steps 1&2 of variant 1!
+1. **Begin by following steps 1 and 2** as outlined in Variant 1 to access the "Transform data" function and explore an example query.
 
-2. Instead of creating queries as described in step 3 of variant 1 you have to choose a generator function on the left side under the folder "Generator". For this step, we'll choose the getObject function. After clicking it you'll be presented with a screen where you need to put your parameters into. The "objectName" is "C_APPLICATION_COMPONENT" and "langIndependentAttributes" should have the value "NAME,A_BUSINESS_FITNESS". "langDependentAttributes" is left to be empty. Afterwards, click "Invoke".
+2. **Diverging from Variant 1**, instead of manually creating queries, navigate to the "Generator" folder on the left side and select a generator function, such as getObject. Upon selecting, you'll be prompted to enter specific parameters. For instance, set "objectName" to "C_APPLICATION_COMPONENT" and "langIndependentAttributes" to "NAME,A_BUSINESS_FITNESS", leaving "langDependentAttributes" empty. Then, click "Invoke".
 
-![Generator Function](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/5a041e16-42db-4960-89e9-8e87565f9e79)
+    ![Invoke Generator Function](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/5a041e16-42db-4960-89e9-8e87565f9e79)
 
-3. You are now presented with text that should look like the image below. Copy that text and start a new, blank query. Paste the text into the advanced editor and rename the query to “Application Component”.
+3. **The screen will display a code snippet** resembling the example below. Copy this code and initiate a new blank query. In the advanced editor, paste the copied code and rename the query to “Application Component”.
 
-4. Follow the other steps in variant 1 but use generator functions whenever you are required.
+4. **Proceed with the steps from Variant 1**, but replace manual query creation with the use of generator functions as needed.
 
 
 ## 3. Create Relations
