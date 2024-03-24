@@ -74,11 +74,11 @@ To import your first data from ADOIT into PowerBI while enabling both local and 
 
 2. **Diverging from Variant 1**, instead of manually creating queries, navigate to the "Generator" folder on the left side and select a generator function, such as getObject. Upon selecting, you'll be prompted to enter specific parameters. For instance, set "objectName" to "C_APPLICATION_COMPONENT" and "langIndependentAttributes" to "NAME,A_BUSINESS_FITNESS", leaving "langDependentAttributes" empty. Then, click "Invoke".
 
-![Invoke Generator Function](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/5a041e16-42db-4960-89e9-8e87565f9e79)
+    ![Invoke Generator Function](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/5a041e16-42db-4960-89e9-8e87565f9e79)
 
 3. **The screen will display a code snippet** resembling the example below. Copy this code and initiate a new blank query. In the advanced editor, paste the copied code and rename the query to “Application Component”.
 
-![Generator Snippet](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/ddc74f26-d714-4c54-97b8-7556c8489813)
+    ![Generator Snippet](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/ddc74f26-d714-4c54-97b8-7556c8489813)
 
 
 4. **Proceed with the steps from Variant 1**, but replace manual query creation with the use of generator functions as needed.
