@@ -1,23 +1,20 @@
-Welcome to the ConnectForPowerBI wiki!
-
 # ConnectForPowerBI
 Templates to connect ADOIT with PowerBI
 
 Connect for Power BI allows beginners and experts to create their own dashboards and work flexibly with ADOIT data.
 
-**[ADOIT Connect for Power BI](https://github.com/BOC-Group/ConnectForPowerBI/wiki/ADOIT-Connect-for-Power-BI)**
+To get started, please look at the [Usage Example](https://github.com/BOC-Group/ConnectForPowerBI/wiki/Usage-Example)
 
 # Features
-* Pre-defined Power BI template to visualize your ADOIT data.
+* Pre-defined set of Power BI functions to load your ADOIT data.
 * Export objects from ADOIT to Power BI.
 * Connect different objects from ADOIT and synchronize those relations.
 
 # Version Information
-* VERSION: 1.0
-* Release Date: 15.10.2021
-* Last Update: 15.10.2021
-* Supported Languages: English
+* VERSION: 4.0
+* Release Date: 08.04.2024
+* Supported Languages: Every Language
 * Compatibility
-  * ADOIT 12.0 or higher
+  * ADOIT 15.0 or higher
   * PowerBI Desktop 2.9 or higher
 * Support: Corrective
