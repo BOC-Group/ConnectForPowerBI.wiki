@@ -65,6 +65,8 @@ To import your first data from ADOIT into PowerBI follow these simple steps:
 
     This will create a table showing pairs of IDs for Application Components and Capabilities connected through the “Realization” relation.
 
+    Note: This in-between table is not strictly necessary. You can also directly add the relation inside the attributes of the Application Components. Skipping the in-between table is only considered best practice if you have one or at max two relations, since it will exponentially increase the size of your data table.
+
 7. **Save Your Work**: To finish, click “Close & Apply” in the top-left corner. This saves all your queries and imports the data into PowerBI.
 
 ### Variant 2: Using generator functions (local & cloud refresh)
