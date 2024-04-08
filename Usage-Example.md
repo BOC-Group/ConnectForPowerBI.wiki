@@ -150,4 +150,4 @@ There you have it! You've successfully created a Pie Chart and a Matrix in Power
 
 ## 5. Conclusion and Additional Resources
 
-You've now learned how to configure, load data, and create visual relationships and reports in PowerBI. For further assistance, you can download this complete example from [here](this link). If you want to start your analysis, you can download the latest version of the template [here](this link)
+You've now learned how to configure, load data, and create visual relationships and reports in PowerBI. For further assistance, you can download this complete example from [here](https://github.com/BOC-Group/ConnectForPowerBI/raw/main/templates/Data%20Example%20v4.0.pbix). If you want to start your analysis, you can download the latest version of the template [here](https://github.com/BOC-Group/ConnectForPowerBI/raw/main/templates/Template%20v4.0.pbit)
