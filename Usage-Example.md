@@ -1,4 +1,4 @@
-Welcome to our comprehensive guide designed to help you navigate and utilize ConnectForPowerBI and PowerBI effectively. This step-by-step manual is crafted especially for those new to these tools, providing clear instructions to assist you in generating reports similar to the one illustrated below. Before diving in, ensure you can connect to ADOIT using one of the supported REST methods. If you're uncertain about this process, please consult the [Rest Configuration](https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BWIP%5D-Rest-configuration) guide for more information.
+Welcome to our comprehensive guide designed to help you navigate and utilize ConnectForPowerBI and PowerBI effectively. This step-by-step manual is crafted especially for those new to these tools, providing clear instructions to assist you in generating reports similar to the one illustrated below. Before diving in, ensure you can connect to ADOIT using one of the supported REST methods. If you're uncertain about this process, please consult the [Rest Configuration](https://github.com/BOC-Group/ConnectForPowerBI/wiki/Rest-configuration) guide for more information.
 
 ![Wiki 1](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/e921c85f-b76b-4149-822c-0841a4aff69b)
 
@@ -26,7 +26,7 @@ To import your first data from ADOIT into PowerBI follow these simple steps:
 
 1. **Begin the Process**: First, find the “Transform data” button in the “Home” tab, located at the top of your screen, and click it. This will open a new window where you'll see a list of queries on the left side.
 
-2. **Explore an Example Query**: To understand how queries work, there's an “Examples” query at the top of the list. Click on it and then open the “Advanced” editor in the “Home” tab. Here, you can see the query’s details and get a thorough explanation of all functions at chapter [Functions](https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BWIP%5D-Functions).
+2. **Explore an Example Query**: To understand how queries work, there's an “Examples” query at the top of the list. Click on it and then open the “Advanced” editor in the “Home” tab. Here, you can see the query’s details and get a thorough explanation of all functions at chapter [Functions](https://github.com/BOC-Group/ConnectForPowerBI/wiki/Functions).
 
 3. **Create Your First Query**: Close the advanced editor and start a new, blank query. For this tutorial, we'll focus on Application Components and Capabilities. Copy and paste the code below into the advanced editor and rename the query to “Application Component”:
 
@@ -150,7 +150,4 @@ There you have it! You've successfully created a Pie Chart and a Matrix in Power
 
 ## 5. Conclusion and Additional Resources
 
-You've now learned how to configure, load data, and create visual relationships and reports in PowerBI. For further assistance, you can download a complete example from [here](this link).
-
- 
-
+You've now learned how to configure, load data, and create visual relationships and reports in PowerBI. For further assistance, you can download this complete example from [here](this link). If you want to start your analysis, you can download the latest version of the template [here](this link)
