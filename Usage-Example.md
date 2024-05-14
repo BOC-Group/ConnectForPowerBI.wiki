@@ -14,7 +14,7 @@ Please open the downloaded .pbit file. You will be presented with the following 
    - OAuthScope: Specify the scope name as defined in the ADOIT admin toolkit.
    - OAuthID: Enter the ID from the ADOIT web admin page.
    - OAuthSecret: Provide the secret from the ADOIT web admin page.
-5. Click “Load” to validate and apply your settings.min page.
+5. Click “Load” to validate and apply your settings.
 
 ## 2. Loading data from ADOIT
 
