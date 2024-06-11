@@ -4,8 +4,8 @@
 * ### [Rest configuration][rest]
 
 ***
-### [[Legacy] How-To v4.0][techDoc4_0]
-### [[Legacy] ADOIT Connect for Power BI][legacyConnect]
+* ### [[Legacy] How-To v4.0][techDoc4_0]
+* ### [[Legacy] ADOIT Connect for Power BI][legacyConnect]
 
 
 [home]: https://github.com/BOC-Group/ConnectForPowerBI/wiki
