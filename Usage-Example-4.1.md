@@ -18,9 +18,7 @@ Please open the downloaded .pbit file. You will be presented with the following 
 
 ## 2. Loading data from ADOIT
 
-There are 2 ways to load data from ADOIT. The first one is easier to execute but doesn't allow you to refresh the data from PowerBI Service (web based variant of PowerBI). So if you intend to publish your result and want to **refresh** them from PowerBI Service, then you'd need to follow the instructions from the second variant.
-
-### Variant 1: Using normal functions (local refresh only)
+Other than in previous versions, you can use the same functions to load data easily locally or using PowerBI Service in the cloud!
 
 To import your first data from ADOIT into PowerBI follow these simple steps:
 
@@ -68,23 +66,6 @@ To import your first data from ADOIT into PowerBI follow these simple steps:
     Note: This in-between table is not strictly necessary. You can also directly add the relation inside the attributes of the Application Components. Skipping the in-between table is only considered best practice if you have one or at max two relations, since it will exponentially increase the size of your data table.
 
 7. **Save Your Work**: To finish, click “Close & Apply” in the top-left corner. This saves all your queries and imports the data into PowerBI.
-
-### Variant 2: Using generator functions (local & cloud refresh)
-To import your first data from ADOIT into PowerBI while enabling both local and cloud refresh, proceed as follows:
-
-1. **Begin by following steps 1 and 2** as outlined in Variant 1 to access the "Transform data" function and explore an example query.
-
-2. **Diverging from Variant 1**, instead of manually creating queries, navigate to the "Generator" folder on the left side and select a generator function, such as getObject. Upon selecting, you'll be prompted to enter specific parameters. For instance, set "objectName" to "C_APPLICATION_COMPONENT" and "langIndependentAttributes" to "NAME,A_BUSINESS_FITNESS", leaving "langDependentAttributes" empty. Then, click "Invoke".
-
-    ![Invoke Generator Function](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/5a041e16-42db-4960-89e9-8e87565f9e79)
-
-3. **The screen will display a code snippet** resembling the example below. Copy this code and initiate a new blank query. In the advanced editor, paste the copied code and rename the query to “Application Component”.
-
-    ![Generator Snippet](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/ddc74f26-d714-4c54-97b8-7556c8489813)
-
-
-4. **Proceed with the steps from Variant 1**, but replace manual query creation with the use of generator functions as needed.
-
 
 ## 3. Create Relations
 Great job on loading your ADOIT data into PowerBI! Next, we'll connect the dots by establishing relationships between your tables. Here's how you can easily do it:
