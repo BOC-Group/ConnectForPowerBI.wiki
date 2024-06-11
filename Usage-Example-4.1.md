@@ -3,7 +3,7 @@ Welcome to our comprehensive guide designed to help you navigate and utilize Con
 ![Wiki 1](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/e921c85f-b76b-4149-822c-0841a4aff69b)
 
 ## 1. Initial Configuration of the Template
-Please open the downloaded .pbit file. You will be presented with the following screen, where you have to add a few parameters to make the template work.
+Please open the .pbit file you downloaded from [Releases](https://github.com/BOC-Group/ConnectForPowerBI/releases/latest). You will be presented with the following screen, where you have to add a few parameters to make the template work.
 
 ![Wiki 2](https://github.com/BOC-Group/ConnectForPowerBI/assets/28571214/92bd281d-852a-4539-b149-814d4cb704bd)
 
