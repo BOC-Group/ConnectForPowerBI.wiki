@@ -1,4 +1,4 @@
-This page explain every function that should be used by a User of ConnectForPowerBI
+This page explains every function that should be used by a User of ConnectForPowerBI
 
 
 ## getObject(objectName as text, langIndependentAttributes as list, langDependentAttributes as list)
