@@ -1,10 +1,10 @@
 * ### [Home][home]
-* ### [How-To v4.1][techDoc4_1]
+* ### [Usage Example v4.1][techDoc4_1]
 * ### [Functions][functions]
 * ### [Rest configuration][rest]
 
 ***
-* ### [[Legacy] How-To v4.0][techDoc4_0]
+* ### [[Legacy] Usage Example v4.0][techDoc4_0]
 * ### [[Legacy] ADOIT Connect for Power BI][legacyConnect]
 
 
