@@ -1,7 +1,7 @@
 # ConnectForPowerBI
 Connect for Power BI allows beginners and experts to create their own dashboards and work flexibly with ADOIT data.
 
-To get started, please look at the [Usage Example](https://github.com/BOC-Group/ConnectForPowerBI/wiki/Usage-Example)
+To get started, please look at the [Usage Example](https://github.com/BOC-Group/ConnectForPowerBI/wiki/Usage-Example-4.1)
 
 # Features
 * Pre-defined set of Power BI functions to load your ADOIT data.
