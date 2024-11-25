@@ -70,3 +70,7 @@ The connection between ADONIS and Power BI is realized through the usage of the 
 <p align="center">
   <img src="https://github.com/kapfi02/testUserGuide/blob/main/12_files/image11.png" alt="Power BI template with ADONIS data">
 </p>
+
+## 4. Download
+
+Download tba.
