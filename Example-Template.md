@@ -70,16 +70,3 @@ The connection between ADONIS and Power BI is realized through the usage of the 
 <p align="center">
   <img src="https://github.com/kapfi02/testUserGuide/blob/main/12_files/image11.png" alt="Power BI template with ADONIS data">
 </p>
-
----
-
-## 4. Security
-
-The user has to possess the rights to read the information from ADONIS.
-
-The fact that Basic Authentication has to be permitted for Power BI means that it is also generally enabled.
-
-The template and instructions are provided "as is" and "as available," with BOC assuming no liability for the information provided herein. Users are responsible for configuring communication and authentication between Power BI and ADONIS in compliance with their organization’s guidelines and security requirements.
-We strongly advise consulting with IT and security professionals to verify compatibility and safeguard sensitive information.
-
-In case one considers OAuth authentication to work with the template Microsoft recommends that the Data Connectors should not use confidential secrets in their OAuth flows, as users may inspect the extension or network traffic to learn the secret. You can learn more [here](https://learn.microsoft.com/en-us/power-query/handling-authentication).
