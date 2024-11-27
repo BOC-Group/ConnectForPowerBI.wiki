@@ -4,9 +4,8 @@
 * ### [Rest configuration][rest]
 
 ***
-<h3 align="center">REST</h3>
+<h2 align="center">REST</h3>
 
-***
 
 <h3 align="left">ADONIS 14.x.x/15.x.x</h3>
 <h3 align="left">ADOIT 15.x.x/16.x.x</h3>
