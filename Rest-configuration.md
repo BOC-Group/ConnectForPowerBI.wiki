@@ -33,32 +33,35 @@ When configuring ADOIT for ConnectForPowerBI, you have two user-friendly authent
 </table>
 
 ### Option 1: Basic Authentication
-This is the straightforward method where you use your existing ADOIS/ADOIT credentials to log in. It's simple and efficient, especially if you are familiar with ADOIT's interface.
+This is the straightforward method where you use your existing ADOIT/ADONIS credentials to log in. It's simple and efficient, especially if you are familiar with ADOIT's interface.
 
 To enable Basic Authentication for your users, you can follow the detailed steps in this guide:
 
-[ADOIT 17.x.x Basic Authentication](https://docs.boc-group.com/adoit/en/docs/16.0/administration_manual/lbm-000000/?_gl=1*1iafyc7*_gcl_au*MTIxOTQwMzQ2NC4xNzA1OTI5MzA0*_ga*MTk3OTAyMDQwMi4xNzA1OTI5MzA0*_ga_JS2NDPDBD8*MTcwNTk1OTE4OS4yLjEuMTcwNTk1OTI0Ni4wLjAuMA..&_ga=2.156155902.437426613.1705929305-1979020402.1705929304#libcs-L7000)
+[ADOIT 17.x.x & ADONIS 16.x.x][restBasicAuthWebATK]
 
-[ADOIT 15.x.x and 16.x.x Basic Authentication](https://docs.boc-group.com/adoit/en/docs/15.0/administration_manual/lbm-000000/?_gl=1*1iafyc7*_gcl_au*MTIxOTQwMzQ2NC4xNzA1OTI5MzA0*_ga*MTk3OTAyMDQwMi4xNzA1OTI5MzA0*_ga_JS2NDPDBD8*MTcwNTk1OTE4OS4yLjEuMTcwNTk1OTI0Ni4wLjAuMA..&_ga=2.156155902.437426613.1705929305-1979020402.1705929304#libcs-L7000)
 
-[ADONIS 16.x.x Basic Authentication](https://docs.boc-group.com/adoit/en/docs/16.0/administration_manual/lbm-000000/?_gl=1*1iafyc7*_gcl_au*MTIxOTQwMzQ2NC4xNzA1OTI5MzA0*_ga*MTk3OTAyMDQwMi4xNzA1OTI5MzA0*_ga_JS2NDPDBD8*MTcwNTk1OTE4OS4yLjEuMTcwNTk1OTI0Ni4wLjAuMA..&_ga=2.156155902.437426613.1705929305-1979020402.1705929304#libcs-L7000)
+[[Legacy] ADOIT 15.x.x and 16.x.x Basic Authentication][restBasicAuthATK]
 
-[ADONIS14.x.x and 15.x.x Basic Authentication](https://docs.boc-group.com/adonis/en/docs/15.0/administration_manual/lbm-000000/?_gl=1*1iafyc7*_gcl_au*MTIxOTQwMzQ2NC4xNzA1OTI5MzA0*_ga*MTk3OTAyMDQwMi4xNzA1OTI5MzA0*_ga_JS2NDPDBD8*MTcwNTk1OTE4OS4yLjEuMTcwNTk1OTI0Ni4wLjAuMA..&_ga=2.156155902.437426613.1705929305-1979020402.1705929304#libcs-L7000)
+[[Legacy] ADONIS14.x.x and 15.x.x Basic Authentication][restBasicAuthATK]
 
 ### Option 2: OAuth (client credentials flow)
 To enable OAuth for your users, you can follow the detailed steps in this guide:
 Note: If you want to update your data from PowerBI Service (Microsoft cloud) instead of PowerBI Desktop, you cant choose this option.
 
 
-[ADOIT 17.x.x OAuth](https://docs.boc-group.com/adoit/en/docs/17.0/admin_page/compset-00000/#compset-R7000)
+[ADOIT 17.x.x & ADONIS 16.x.x][restoAuthWebATK]
 
-[ADOIT 15.x.x and 16.x.x OAuth](https://docs.boc-group.com/adoit/en/docs/16.0/administration_manual/lbm-000000/?_gl=1*1iafyc7*_gcl_au*MTIxOTQwMzQ2NC4xNzA1OTI5MzA0*_ga*MTk3OTAyMDQwMi4xNzA1OTI5MzA0*_ga_JS2NDPDBD8*MTcwNTk1OTE4OS4yLjEuMTcwNTk1OTI0Ni4wLjAuMA..&_ga=2.156155902.437426613.1705929305-1979020402.1705929304#libcs-L8000)
+[[Legacy] ADOIT 15.x.x and 16.x.x Basic Authentication][restBasicAuthATK]
 
-[ADONIS 16.x.x OAuth](https://docs.boc-group.com/adonis/en/docs/16.0/admin_page/compset-00000/#compset-R7000)
-
-[ADONIS14.x.x and 15.x.x OAuth](https://docs.boc-group.com/adonis/en/docs/15.0/administration_manual/lbm-000000/?_gl=1*1iafyc7*_gcl_au*MTIxOTQwMzQ2NC4xNzA1OTI5MzA0*_ga*MTk3OTAyMDQwMi4xNzA1OTI5MzA0*_ga_JS2NDPDBD8*MTcwNTk1OTE4OS4yLjEuMTcwNTk1OTI0Ni4wLjAuMA..&_ga=2.156155902.437426613.1705929305-1979020402.1705929304#libcs-L8000)
+[[Legacy] ADONIS14.x.x and 15.x.x Basic Authentication][restBasicAuthATK]
 
 ### Disclaimer
 The template and instructions are provided "as is" and "as available," with BOC assuming no liability for the information provided herein. Users are responsible for configuring communication and authentication between Power BI and ADONIS in compliance with their organization’s guidelines and security requirements. We strongly advise consulting with IT and security professionals to verify compatibility and safeguard sensitive information.
 
 In case one considers OAuth authentication to work with the template Microsoft recommends that the Data Connectors should not use confidential secrets in their OAuth flows, as users may inspect the extension or network traffic to learn the secret. You can learn more [here](https://learn.microsoft.com/en-us/power-query/handling-authentication).
+
+
+[restBasicAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-Basic-Auth-ATK
+[restBasicAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-Basic-Auth-Web-ATK
+[restOAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-OAuth-ATK
+[restOAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-OAuth-Web-ATK
