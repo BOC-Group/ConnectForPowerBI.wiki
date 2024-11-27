@@ -1,11 +1,12 @@
 * ### [Home][home]
 
 * ### [Functions][functions]
-* ### [Rest configuration][rest]
+
 
 ***
 <h2 align="center">REST</h2>
 
+* ### [Overview][rest]
 * ### [Basic Auth][restBasicAuthWebATK]
 * ### [OAuth][restOAuthWebATK]
 * ### [[Legacy] Basic Auth][restBasicAuthATK]
@@ -24,7 +25,7 @@
 
 [home]: https://github.com/BOC-Group/ConnectForPowerBI/wiki
 [functions]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Functions
-[rest]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Rest-configuration
+[rest]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-Overview
 [techDocADOIT4_1]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Usage-Example-4.1
 [techDocADOIT4_0]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-Usage-Example-v4.0
 [legacyConnect]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BLegacy%5D-ADOIT-Connect-for-Power-BI
