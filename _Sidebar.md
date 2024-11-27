@@ -2,8 +2,6 @@
 
 * ### [Functions][functions]
 
-
-***
 <h2 align="center">REST</h2>
 
 * ### [Overview][rest]
