@@ -2,7 +2,7 @@
 
 ### 1. Prerequisites
 
-*ADONIS 14.0 or higher and Power BI Desktop 2.9 or higher must be installed.*
+*ADOIT 15.x.x/16.x.x OR ADONIS 14.x.x/15.x.x must be installed*
 
 **The following description is done by using ADONIS 15.0.**
 
