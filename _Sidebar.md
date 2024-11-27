@@ -30,7 +30,7 @@
 [legacyConnect]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BLegacy%5D-ADOIT-Connect-for-Power-BI
 [techDocADONIS4_1]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Example-Template
 
-[restBasicAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-Basic-Auth-ATK
-[restBasicAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-Basic-Auth-Web-ATK
-[restOAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-OAuth-ATK
-[restOAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-OAuth-Web-ATK
+[restBasicAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-Basic-Auth
+[restBasicAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Basic-Auth
+[restOAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-OAuth
+[restOAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/OAuth
