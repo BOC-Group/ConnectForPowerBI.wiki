@@ -6,8 +6,6 @@
 
 **The following description is done by using ADONIS 14.0.**
 
-**Note:** If you use an older version than ADONIS 14.0, please go to Chapter 6 after completing step 3 of chapter 3.2.
-
 ### 2. Unlock Basic Authentication in Administration Toolkit
 
 1. **Library Management**:  
