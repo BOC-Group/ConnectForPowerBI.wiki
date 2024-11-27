@@ -5,8 +5,8 @@
 
 ***
 <h2 align="center">REST</h2>
-<h3 align="center">ADONIS 14.x.x/15.x.x & ADOIT 15.x.x/16.x.x</h3>
-<h3 align="center"></h3>
+<h3 align="center">ADONIS 14.x.x/15.x.x</h3>
+<h3 align="center">ADOIT 15.x.x/16.x.x</h3>
 
 ***
 <h2 align="center">ADOIT</h2>
