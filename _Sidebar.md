@@ -6,20 +6,8 @@
 ***
 <h2 align="center">REST</h2>
 
-
-<h3 align="left">ADONIS 16.x.x</h3>
-<h3 align="left">ADOIT 17.x.x</h3>
-<h1 align="center"></h1>
-
 * ### [Basic Auth][restBasicAuthWebATK]
 * ### [OAuth][restOAuthWebATK]
-
-
-
-<h3 align="left">ADONIS 14.x.x/15.x.x</h3>
-<h3 align="left">ADOIT 15.x.x/16.x.x</h3>
-<h1 align="center"></h1>
-
 * ### [[Legacy] Basic Auth][restBasicAuthATK]
 * ### [[Legacy] OAuth][restOAuthATK]
 
