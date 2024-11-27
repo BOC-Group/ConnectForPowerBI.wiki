@@ -4,11 +4,18 @@
 * ### [Rest configuration][rest]
 
 ***
-<h2 align="center">REST</h2>
-<h3 align="center">ADONIS 14.x.x/15.x.x</h3>
-<h3 align="center">ADOIT 15.x.x/16.x.x</h3>
+<h3 align="center">REST</h3>
 
 ***
+
+<h3 align="left">ADONIS 14.x.x/15.x.x</h3>
+<h3 align="left">ADOIT 15.x.x/16.x.x</h3>
+<h1 align="center"></h3>
+
+
+
+
+
 <h2 align="center">ADOIT</h2>
 
 * ### [Usage Example v4.1][techDocADOIT4_1]
