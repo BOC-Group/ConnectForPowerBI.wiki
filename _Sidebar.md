@@ -4,16 +4,15 @@
 * ### [Rest configuration][rest]
 
 ***
-<h2 align="center">REST</h3>
+<h2 align="center">REST</h2>
 
 
 <h3 align="left">ADONIS 14.x.x/15.x.x</h3>
 <h3 align="left">ADOIT 15.x.x/16.x.x</h3>
-<h1 align="center"></h3>
+<h1 align="center"></h1>
 
-
-
-
+* ### [Basic Auth][restBasicAuthWebATK]
+* ### [[Legacy] Basic Auth][restBasicAuthATK]
 
 <h2 align="center">ADOIT</h2>
 
@@ -32,3 +31,8 @@
 [techDocADOIT4_0]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-Usage-Example-v4.0
 [legacyConnect]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BLegacy%5D-ADOIT-Connect-for-Power-BI
 [techDocADONIS4_1]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Example-Template
+
+[restBasicAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-Basic-Auth-ATK
+[restBasicAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-Basic-Auth-Web-ATK
+[restOAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-OAuth-ATK
+[restOAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-OAuth-Web-ATK
