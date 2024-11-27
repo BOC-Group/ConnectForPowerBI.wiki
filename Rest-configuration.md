@@ -46,9 +46,9 @@ To enable OAuth for your users, you can follow the detailed steps in this guide:
 Note: If you want to update your data from PowerBI Service (Microsoft cloud) instead of PowerBI Desktop, you cant choose this option.
 
 
-* [ADOIT 17.x.x & ADONIS 16.x.x][restoAuthWebATK]
-* [[Legacy] ADOIT 15.x.x and 16.x.x][restBasicAuthATK]
-* [[Legacy] ADONIS14.x.x and 15.x.x][restBasicAuthATK]
+* [ADOIT 17.x.x & ADONIS 16.x.x][restOAuthWebATK]
+* [[Legacy] ADOIT 15.x.x and 16.x.x][restOAuthATK]
+* [[Legacy] ADONIS14.x.x and 15.x.x][restOAuthATK]
 
 ### Disclaimer
 The template and instructions are provided "as is" and "as available," with BOC assuming no liability for the information provided herein. Users are responsible for configuring communication and authentication between Power BI and ADONIS in compliance with their organization’s guidelines and security requirements. We strongly advise consulting with IT and security professionals to verify compatibility and safeguard sensitive information.
