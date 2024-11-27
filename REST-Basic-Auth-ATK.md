@@ -1,35 +1,6 @@
-# ADONIS Connect for Power BI - User Guide
+## Setup
 
-## 1. Scenario Overview
-
-The ADONIS Connect for Power BI scenario enables a connection between the data stored in ADONIS and Microsoft Power BI.
-
-**Note**: This document focuses on integration with ADONIS. Integration with ADOIT and ADOGRC is also possible.
-
-The current version of the module supports the following features:
-
-- **Quick start with predefined template**: Use the predefined dashboard to visualize your key BPM data in Power BI. By inserting your URL, the dashboard will automatically be updated with your data from ADONIS.
-- **Reports**: It is possible to embed your Power BI dashboard in MS Teams or MS PowerPoint to keep your colleagues in the loop of the current state of your Process Management Portfolio.
-- **Real-time Synchronization**: View your ADONIS data in real-time in Power BI by synchronizing your dashboard or configure the dashboard to update itself at certain intervals.
-- **Personalize your dashboard**: Change the colors, content and shapes of your graphic presentations quickly and easily by leveraging the data from your ADONIS repository without coding.
-
-The following image shows one page of the predefined template in Power BI having data retrieved from ADONIS:
-
-<p align="center">
-  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image01.png" alt="Dashboard in Power BI showing Risks that are connected to Processes in ADONIS.">
-</p>
-
----
-
-## 2. Architecture
-
-The connection between ADONIS and Power BI is realized through the usage of the ADONIS Standard REST API. Power BI needs the BASE URL of the ADONIS version that the user is currently using. How this is done will be demonstrated in the next chapter.
-
----
-
-## 3. Setup
-
-### 3.1 Prerequisites
+### 1. Prerequisites
 
 *ADONIS 11.0 or higher and Power BI Desktop 2.9 or higher must be installed.*
 
@@ -37,7 +8,7 @@ The connection between ADONIS and Power BI is realized through the usage of the 
 
 **Note:** If you use an older version than ADONIS 14.0, please go to Chapter 6 after completing step 3 of chapter 3.2.
 
-### 3.2 Unlock Basic Authentication in Administration Toolkit
+### 2. Unlock Basic Authentication in Administration Toolkit
 
 1. **Library Management**:  
    To access the ADONIS data in Power BI, Basic Authentication must first be allowed in the Administration Toolkit. In order to do this, open Administration Toolkit and click on the **Library Management** menu. Then click on **Component Settings** and expand the list of Component Settings by clicking on the plus sign. Further, open **Standard RESTful services** and double-click on **General**.
