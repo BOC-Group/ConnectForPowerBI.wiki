@@ -37,23 +37,18 @@ This is the straightforward method where you use your existing ADOIT/ADONIS cred
 
 To enable Basic Authentication for your users, you can follow the detailed steps in this guide:
 
-[ADOIT 17.x.x & ADONIS 16.x.x][restBasicAuthWebATK]
-
-
-[[Legacy] ADOIT 15.x.x and 16.x.x Basic Authentication][restBasicAuthATK]
-
-[[Legacy] ADONIS14.x.x and 15.x.x Basic Authentication][restBasicAuthATK]
+* [ADOIT 17.x.x & ADONIS 16.x.x][restBasicAuthWebATK]
+* [[Legacy] ADOIT 15.x.x and 16.x.x][restBasicAuthATK]
+* [[Legacy] ADONIS14.x.x and 15.x.x][restBasicAuthATK]
 
 ### Option 2: OAuth (client credentials flow)
 To enable OAuth for your users, you can follow the detailed steps in this guide:
 Note: If you want to update your data from PowerBI Service (Microsoft cloud) instead of PowerBI Desktop, you cant choose this option.
 
 
-[ADOIT 17.x.x & ADONIS 16.x.x][restoAuthWebATK]
-
-[[Legacy] ADOIT 15.x.x and 16.x.x Basic Authentication][restBasicAuthATK]
-
-[[Legacy] ADONIS14.x.x and 15.x.x Basic Authentication][restBasicAuthATK]
+* [ADOIT 17.x.x & ADONIS 16.x.x][restoAuthWebATK]
+* [[Legacy] ADOIT 15.x.x and 16.x.x][restBasicAuthATK]
+* [[Legacy] ADONIS14.x.x and 15.x.x][restBasicAuthATK]
 
 ### Disclaimer
 The template and instructions are provided "as is" and "as available," with BOC assuming no liability for the information provided herein. Users are responsible for configuring communication and authentication between Power BI and ADONIS in compliance with their organization’s guidelines and security requirements. We strongly advise consulting with IT and security professionals to verify compatibility and safeguard sensitive information.
