@@ -16,7 +16,7 @@ The current version of the module supports the following features:
 The following image shows one page of the predefined template in Power BI having data retrieved from ADONIS:
 
 <p align="center">
-  <img src="/images/atk/image01.png" alt="Dashboard in Power BI showing Risks that are connected to Processes in ADONIS.">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image01.png" alt="Dashboard in Power BI showing Risks that are connected to Processes in ADONIS.">
 </p>
 
 ---
@@ -43,46 +43,46 @@ The connection between ADONIS and Power BI is realized through the usage of the 
    To access the ADONIS data in Power BI, Basic Authentication must first be allowed in the Administration Toolkit. In order to do this, open Administration Toolkit and click on the **Library Management** menu. Then click on **Component Settings** and expand the list of Component Settings by clicking on the plus sign. Further, open **Standard RESTful services** and double-click on **General**.
 
 <p align="center">
-  <img src="/images/atk/image02.png" alt="Open Standard RESTful services in ATK.">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image02.png" alt="Open Standard RESTful services in ATK.">
 </p>
 
 2. **Enable MFB REST globally**:  
    Now, you have to enable **Standard RESTful Services** globally in the **Token** tab to use the authenticated REST API. Nothing else has to be done in the Token tab.
 
 <p align="center">
-  <img src="/images/atk/image03.png" alt="Enable Standard RESTful services.">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image03.png" alt="Enable Standard RESTful services.">
 </p>
 
 3. **Configure Settings for Basic Authentication**:  
     Now switch to the next tab **Basic Auth** and make sure that basic authentication is enabled. Further, enable all repository scenarios as shown in Figure 4. After checking all scenarios click on **OK** to save your changes. *Make sure to restart the Application Server before you open ADONIS in the Web Client for the next step.*
 
 <p align="center">
-  <img src="/images/atk/image04.png" alt="Enable Basic Authentication.">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image04.png" alt="Enable Basic Authentication.">
 </p>
 
 4. **Enable Basic Authentication for ADONIS**:  
     Basic Authentication is turned off by default in ADONIS. If you want to use the REST API with Basic Authentication, you need to adapt the **Security settings** on the Admin Page. To open the Admin Page open a web browser and navigate to the BASE URL of your respective ADONIS installation, which could look as follows: `http://<SERVER_NAME>:<TOMCAT_PORT>/ADONIS14_0/admin.view`.
 
 <p align="center">
-  <img src="/images/atk/image05.png" alt="Admin View in ADONIS.">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image05.png" alt="Admin View in ADONIS.">
 </p>
 
 You will be lead to a new site, where you can configure your authentication settings. Click on the **Security settings** button.
 
 <p align="center">
-  <img src="/images/atk/image06.png" alt="Open Security settings.">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image06.png" alt="Open Security settings.">
 </p>
 
 A new window will pop up with JSON code. You only have to allow basic authentication for all IP addresses by putting **allow all** between the brackets. Search for the keyword **rest**. The code in the security settings should look like this after editing:
 
 <p align="center">
-  <img src="/images/atk/image07.png" alt="Allow Basic Authentication as Admin.">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image07.png" alt="Allow Basic Authentication as Admin.">
 </p>
 
 After **saving** your changes in the JSON code, make sure to save your changes in the admin view before logging out.
 
 <p align="center">
-  <img src="/images/atk/image08.png" alt="Save changes.">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image08.png" alt="Save changes.">
 </p>
 
 ---
@@ -112,7 +112,7 @@ After **saving** your changes in the JSON code, make sure to save your changes i
     5. Click **Load** to validate and apply your settings.
 
 <p align="center">
-  <img src="/images/atk/image09.png" alt="Rest Basis URL.">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image09.png" alt="Rest Basis URL.">
 </p>
 
    **Note**: Make sure that the ADONIS services are running, as Power BI pulls the ADONIS data directly from the ADONIS web client.
@@ -120,7 +120,7 @@ After **saving** your changes in the JSON code, make sure to save your changes i
 3. The data will not be able to load at first because you have to insert your ADONIS credentials to access the data in Power BI. A window will pop up, in which you have to switch to the **Basic tab** and enter your credentials.
 
 <p align="center">
-  <img src="/images/atk/image10.png" alt="Enter ADONIS credentials in Power BI">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image10.png" alt="Enter ADONIS credentials in Power BI">
 </p>
 
 4. Once all these steps have been completed, the template should be filled with your data and your data will be visualized in Power BI.
@@ -128,7 +128,7 @@ After **saving** your changes in the JSON code, make sure to save your changes i
     *Please note that errors may occur if certain objects in the prebuilt template are missing from your repository. You can simply delete the parts that are not functioning as expected.*
 
 <p align="center">
-  <img src="/images/atk/image11.png" alt="Power BI template with ADONIS data">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image11.png" alt="Power BI template with ADONIS data">
 </p>
 
 ---
