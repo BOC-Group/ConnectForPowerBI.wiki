@@ -55,8 +55,7 @@ The template and instructions are provided "as is" and "as available," with BOC 
 
 In case one considers OAuth authentication to work with the template Microsoft recommends that the Data Connectors should not use confidential secrets in their OAuth flows, as users may inspect the extension or network traffic to learn the secret. You can learn more [here](https://learn.microsoft.com/en-us/power-query/handling-authentication).
 
-
-[restBasicAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-Basic-Auth-ATK
-[restBasicAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-Basic-Auth-Web-ATK
-[restOAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-OAuth-ATK
-[restOAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-OAuth-Web-ATK
+[restBasicAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-Basic-Auth
+[restBasicAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Basic-Auth
+[restOAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-OAuth
+[restOAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/OAuth
