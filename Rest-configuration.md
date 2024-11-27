@@ -1,4 +1,4 @@
-When configuring ADOIT for ConnectForPowerBI, you have two user-friendly authentication options to choose from. Let’s look at what these options are and how you can set them up:
+When configuring ADOIT/ADONIS for ConnectForPowerBI, you have two user-friendly authentication options to choose from. Let’s look at what these options are and how you can set them up:
 
 ### Security
 <table>
