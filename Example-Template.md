@@ -39,7 +39,7 @@ Follow the link below to configure your REST settings:
 
 Download the .pbit Template file below:
 
-[Example Template](https://github.com/BOC-Group/ConnectForPowerBI/raw/main/templates/ADOIT/Data%20Example%20v4.1.pbix)
+[Example Template](https://github.com/BOC-Group/ConnectForPowerBI/raw/refs/heads/main/templates/ADONIS/Template%20ADONIS.pbit)
 
 ---
 
