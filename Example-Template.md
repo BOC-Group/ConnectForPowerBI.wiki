@@ -16,7 +16,7 @@ The current version of the module supports the following features:
 The following image shows one page of the predefined template in Power BI having data retrieved from ADONIS:
 
 <p align="center">
-  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/webatk/image01.png" alt="Dashboard in Power BI showing Risks that are connected to Processes in ADONIS.">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image01.png" alt="Dashboard in Power BI showing Risks that are connected to Processes in ADONIS.">
 </p>
 
 ---
@@ -68,7 +68,7 @@ Download the .pbit Template file below:
     5. Click **Load** to validate and apply your settings.
 
 <p align="center">
-  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/webatk/image09.png" alt="Rest Basis URL.">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image09.png" alt="Rest Basis URL.">
 </p>
 
    **Note**: Make sure that the ADONIS services are running, as Power BI pulls the ADONIS data directly from the ADONIS web client.
@@ -76,13 +76,13 @@ Download the .pbit Template file below:
 3. Only if you are using **OAuth 2.0**, a pop-up window will appear. In this window, select the option to ignore the data protection level check for this file, then click **Save** to proceed.
 
 <p align="center">
-  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/webatk/OAuth 2.0_3.png" alt="Enter ADONIS credentials in Power BI">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/OAuth 2.0_3.png" alt="Enter ADONIS credentials in Power BI">
 </p>
 
 4. The data will not be able to load at first because you have to insert your ADONIS credentials to access the data in Power BI. A window will pop up, in which you have to switch to the **Basic tab** and enter your credentials.
 
 <p align="center">
-  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/webatk/image10.png" alt="Enter ADONIS credentials in Power BI">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image10.png" alt="Enter ADONIS credentials in Power BI">
 </p>
 
 5. Once all these steps have been completed, the template should be filled with your data and your data will be visualized in Power BI.
@@ -90,7 +90,7 @@ Download the .pbit Template file below:
     *Please note that errors may occur if certain objects in the prebuilt template are missing from your repository. You can simply delete the parts that are not functioning as expected.*
 
 <p align="center">
-  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/webatk/image11.png" alt="Power BI template with ADONIS data">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image11.png" alt="Power BI template with ADONIS data">
 </p>
 
 [restOverview]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-Overview
