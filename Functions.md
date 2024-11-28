@@ -2,7 +2,7 @@ This page explains every function that should be used by a User of ConnectForPow
 
 
 ## getObject(objectName as text, langIndependentAttributes as list, langDependentAttributes as list)
-This function allows you to request one type of Object from ADOIT just like you would by searching in ADOIT. Relation attributes will be resolved to IDs of the recipients. 
+This function allows you to request one type of Object from ADOIT/ADONIS just like you would by searching in ADOIT/ADONIS. Relation attributes will be resolved to IDs of the recipients. 
 
 1. objectName — Language independent name of your object. E.g. "C_APPLICATION_COMPONENT" to request "Application Components"
 2. langIndependentAttributes — A list of language independent attribute names to request with the object. E.g {"NAME", "A_DESCRIPTION"} to request the name and description attribute. You can leave the list empty ({}) to request every attribute but doing so will possibly result in extraordinary long processing times from PowerBI, so its best practice to only request attributes needed for reports.
@@ -10,7 +10,7 @@ This function allows you to request one type of Object from ADOIT just like you 
 
 
 ## getObjectWithName(objectName as text, langIndependentAttributes as list, langDependentAttributes as list)
-This function allows you to request one type of Object from ADOIT just like you would by searching in ADOIT. Relation attributes will be resolved to the names of the recipients. If a relation has 2 or more endpoints, the line will be duplicated by PowerBI automatically, to allow for relations on PowerBI.
+This function allows you to request one type of Object from ADOIT/ADONIS just like you would by searching in ADOIT/ADONIS. Relation attributes will be resolved to the names of the recipients. If a relation has 2 or more endpoints, the line will be duplicated by PowerBI automatically, to allow for relations on PowerBI.
 
 1. objectName — Language independent name of your object. E.g. "C_APPLICATION_COMPONENT" to request "Application Components"
 2. langIndependentAttributes — A list of language independent attribute names to request with the object. E.g {"NAME", "A_DESCRIPTION"} to request the name and description attribute. You can leave the list empty ({}) to request every attribute but doing so will possibly result in extraordinary long processing times from PowerBI, so its best practice to only request attributes needed for reports.
@@ -18,7 +18,7 @@ This function allows you to request one type of Object from ADOIT just like you 
 
 
 ## getObjectWithNameDelimiter(objectName as text, langIndependentAttributes as list, langDependentAttributes as list, optional delimiter as text)
-This function allows you to request one type of Object from ADOIT just like you would by searching in ADOIT. Relation attributes will be resolved to the names of the recipients. If a relation has 2 or more endpoints, all the names will be placed into one string, separated by the function attribute "delimiter" .
+This function allows you to request one type of Object from ADOIT/ADONIS just like you would by searching in ADOIT/ADONIS. Relation attributes will be resolved to the names of the recipients. If a relation has 2 or more endpoints, all the names will be placed into one string, separated by the function attribute "delimiter" .
 
 1. objectName — Language independant name of your object. E.g. "C_APPLICATION_COMPONENT" to request "Application Components"
 2. langIndependentAttributes — A list of language independent attribute names to request with the object. E.g {"NAME", "A_DESCRIPTION"} to request the name and description attribute. You can leave the list empty ({}) to request every attribute but doing so will possibly result in extraordinary long processing times from PowerBI, so its best practice to only request attributes needed for reports.

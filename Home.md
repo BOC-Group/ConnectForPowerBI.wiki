@@ -1,18 +1,23 @@
 # ConnectForPowerBI
-Connect for Power BI allows beginners and experts to create their own dashboards and work flexibly with ADOIT data.
+Connect for Power BI allows beginners and experts to create their own dashboards and work flexibly with ADOIT/ADONIS data.
 
-To get started, please look at the [Usage Example](https://github.com/BOC-Group/ConnectForPowerBI/wiki/Usage-Example-4.1)
+## ADOIT
+To get started, please look at the [Usage Example](https://github.com/BOC-Group/ConnectForPowerBI/wiki/Usage-Example-4.1).
+
+## ADONIS
+To get started, please look at the [Example Template User Guide](https://github.com/BOC-Group/ConnectForPowerBI/wiki/Example-Template).
 
 # Features
-* Pre-defined set of Power BI functions to load your ADOIT data.
-* Export objects from ADOIT to Power BI.
-* Connect different objects from ADOIT and synchronize those relations.
+* Pre-defined set of Power BI functions to load your ADOIT/ADONIS data.
+* Export objects from ADOIT/ADONIS to Power BI.
+* Connect different objects from ADOIT/ADONIS and synchronize those relations.
 
 # Version Information
 * VERSION: 4.0
-* Release Date: 08.04.2024
+* Release Date: 28.11.2024
 * Supported Languages: Every Language
 * Compatibility
   * ADOIT 15.0 or higher
+  * ADONIS 14.0 or higher
   * PowerBI Desktop 2.9 or higher
 * Support: Corrective

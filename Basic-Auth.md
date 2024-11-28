@@ -2,7 +2,7 @@
 
 ### 1. Prerequisites
 
-*ADOIT 17 or ADONIS 16.0 must be installed.*
+*ADOIT 17.x.x or ADONIS 16.x.x must be installed.*
 
 **The following description is done using ADONIS 16.0.**
 
@@ -10,7 +10,7 @@
 
 1. **Library Management**:
   
-    - To access the ADONIS data in Power BI, Basic Authentication must first be allowed in the **Administration Page**.
+    - To access the ADOIT/ADONIS data in Power BI, Basic Authentication must first be allowed in the **Administration Page**.
 
     - To do this, **click on the gears icon** in the Administration Page. When you see the Administration banner on top of the login with your Administration credentials.
 
@@ -39,13 +39,13 @@
   <img src="/BOC-Group/ConnectForPowerBI/wiki/images/webatk/image05.png" alt="Configure Standard RESTful services">
 </p>
 
-**Note:** *Make sure to **restart** the Application Server **before** you open ADONIS in the Web Client for the next step.*
+**Note:** *Make sure to **restart** the Application Server **before** you open ADOIT/ADONIS in the Web Client for the next step.*
 
-4. **Enable Basic Authentication for ADONIS**:
+4. **Enable Basic Authentication for ADOIT/ADONIS**:
 
-    **ADONIS 16.1 and higher:** Return to the Home page of the Administration Page and select **Authentication** under *Product Configuration & License* section.
+    **ADOIT 17.0 / ADONIS 16.1 and higher:** Return to the Home page of the Administration Page and select **Authentication** under *Product Configuration & License* section.
 
-    **ADONIS 16.0:** Return to the Home page of the Administration Page and select **More Options** in the top-right corner. Then scroll until you find a **General Settings** button under **Authentication section** and click on it. The following works the same way as described in **Chapter 3.2, point 4** of the User Guide [ADONIS 14.0 till 15.0](https://github.com/kapfi02/testUserGuide/wiki/ADONIS-14.0-till-15.0).
+    **ADONIS 16.0:** Return to the Home page of the Administration Page and select **More Options** in the top-right corner. Then scroll until you find a **General Settings** button under **Authentication section** and click on it. The following works the same way as described in [[Legacy] ADONIS 14.x.x and 15.x.x][restBasicAuthATK] **at 2.4 after the first image**.
 
 <p align="center">
   <img src="/BOC-Group/ConnectForPowerBI/wiki/images/webatk/image06.png" alt="Selecting More Options">
@@ -85,3 +85,5 @@ Select **Allow** and **All** and click *OK*.
 <p align="center">
   <img src="/BOC-Group/ConnectForPowerBI/wiki/images/webatk/image11.png" alt="Save changes">
 </p>
+
+[restBasicAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-Basic-Auth
