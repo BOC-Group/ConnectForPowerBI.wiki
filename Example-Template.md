@@ -76,7 +76,7 @@ Download the .pbit Template file below:
 3. Only if you are using **OAuth 2.0**, a pop-up window will appear. In this window, select the option to ignore the data protection level check for this file, then click **Save** to proceed.
 
 <p align="center">
-  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/OAuth 2.0_3.png" alt="Enter ADONIS credentials in Power BI">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/webatk/OAuth 2.0_3.png" alt="Enter ADONIS credentials in Power BI">
 </p>
 
 4. The data will not be able to load at first because you have to insert your ADONIS credentials to access the data in Power BI. A window will pop up, in which you have to switch to the **Basic tab** and enter your credentials.
