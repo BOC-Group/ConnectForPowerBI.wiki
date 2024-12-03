@@ -37,9 +37,14 @@ Follow the link below to configure your REST settings:
 
 ## 4. Download the Template file
 
-Download the .pbit Template file below:
+We offer two different template files for you to choose from, depending on your language preference:
 
-[Example Template](https://github.com/BOC-Group/ConnectForPowerBI/raw/refs/heads/main/templates/ADONIS/Template%20ADONIS.pbit)
+- **English Template**: [Download EN Template](https://github.com/BOC-Group/ConnectForPowerBI/raw/refs/heads/main/templates/ADONIS/Template%20ADONIS%20EN.pbit)
+- **German Template**: [Download DE Template](https://github.com/BOC-Group/ConnectForPowerBI/raw/refs/heads/main/templates/ADONIS/Template%20ADONIS%20DE.pbit)
+
+*Please ensure you download the correct template based on your language preference. This choice will be important later when opening the `.pbit` file, as detailed in section 5, sub-chapter 2 ("Please open the .pbit file you downloaded before.").*
+
+**Note for FR and PL Users**: Unfortunately, we currently do not offer a template in French (FR) and Polish (PL). The recommended approach is to use the EN template in English, which will work without any additional customizations. If you still wish to use the template in one of these languages, please note that you will need to make further customizations to adjust the visuals, filters, and queries (edited in Transform Data) to align with the data structure.
 
 ---
 
@@ -57,8 +62,8 @@ Download the .pbit Template file below:
    with your IT or security team to ensure HTTPS is properly implemented and maintained in all integrations.
 
 2. Please open the .pbit file you downloaded before. You will be presented with the following screen, where you have to add a few parameters to make the template work.
-
-    1. **Language Selection:** Choose the language for your data.
+  
+    1. **Language Selection**: Choose the language for your data (EN or DE). This step is crucial, as it ensures that the correct template is being used for your language selection. If you choose to use the template in French (FR) or Polish (PL), please ensure you select the appropriate language option. However, please note that the template is not specifically designed for these languages, and errors occur. You will need to adjust the visuals, filters, and queries to align with the language-specific model objects of the chosen language.
     2. **REST Base URL:** Enter the URL of your ADONIS instance, omitting everything after the last “/”. For example, convert https://myadonis-url/ADONIS16_0/auth.view to https://myadonis-url/ADONIS16_0/.
     3. **Repository Index:** Select the repository from which you wish to draw data. If you do not typically choose a repository after logging into ADONIS, enter '1'. Otherwise, number your repositories starting from '1' and enter the corresponding index.
     4. **OAuth Authentication (Optional):** For Basic Authentication, set this to 'false' and leave subsequent fields empty. For OAuth, set to 'true' and fill in the following:
