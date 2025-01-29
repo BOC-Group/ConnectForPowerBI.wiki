@@ -6,10 +6,10 @@
 
 **The following description is done by using ADONIS 15.0.**
 
-### 2. Unlock Basic Authentication in Administration Toolkit
+### 2. Unlock OAuth 2.0 Authentication in Administration Toolkit
 
 1. **Library Management**:  
-    - To access the ADOIT/ADONIS data in Power BI, Basic Authentication must first be allowed in the Administration Toolkit.
+    - To access the ADOIT/ADONIS data in Power BI, OAuth 2.0 Authentication must first be allowed in the Administration Toolkit.
     - In order to do this, open Administration Toolkit and click on the **Library Management** menu.
       - Then click on **Component Settings** and expand the list of Component Settings by clicking on the plus sign.
       - Further, open **Standard RESTful services** and double-click on **General**.
@@ -25,8 +25,8 @@
   <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image03.png" alt="Enable Standard RESTful services.">
 </p>
 
-3. **Configure Settings for Basic Authentication**:  
-    - Switch to the tab **OAuth 2.0** and make sure that OAuth 2.0 is enabled.
+3. **Configure Settings for OAuth 2.0 Authentication**:  
+    - Switch to the tab **OAuth 2.0** and make sure that it is enabled.
     - Further, enable all scenarios as shown in Figure 4.
     - Then Click **Add Scope** and add a new scope.
       - *Leave IP constraints empty and add a name (e. g. REST_READ).*
