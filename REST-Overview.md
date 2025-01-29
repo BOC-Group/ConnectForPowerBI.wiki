@@ -41,8 +41,8 @@ To enable Basic Authentication for your users, please refer to one of these guid
 * [[Legacy] ADOIT 15.x.x and 16.x.x][restBasicAuthATK]
 * [[Legacy] ADONIS 14.x.x and 15.x.x][restBasicAuthATK]
 
-### Option 2: OAuth (client credentials flow)
-To enable OAuth for your users, please refer to one of these guides corresponding to your product and the version you are using:
+### Option 2: OAuth 2.0 (client credentials flow)
+To enable OAuth 2.0 for your users, please refer to one of these guides corresponding to your product and the version you are using:
 
 Note: If you want to update your data from PowerBI Service (Microsoft cloud) instead of PowerBI Desktop, you cant choose this option.
 
@@ -53,7 +53,7 @@ Note: If you want to update your data from PowerBI Service (Microsoft cloud) ins
 ### Disclaimer
 The template and instructions are provided "as is" and "as available," with BOC-Group assuming no liability for the information provided herein. Users are responsible for configuring communication and authentication between Power BI and ADOIT/ADONIS in compliance with their organization’s guidelines and security requirements. We strongly advise consulting with IT and security professionals to verify compatibility and safeguard sensitive information.
 
-In case one considers OAuth authentication to work with the template Microsoft recommends that the Data Connectors should not use confidential secrets in their OAuth flows, as users may inspect the extension or network traffic to learn the secret. You can learn more [here](https://learn.microsoft.com/en-us/power-query/handling-authentication).
+In case one considers OAuth 2.0 authentication to work with the template Microsoft recommends that the Data Connectors should not use confidential secrets in their OAuth 2.0 flows, as users may inspect the extension or network traffic to learn the secret. You can learn more [here](https://learn.microsoft.com/en-us/power-query/handling-authentication).
 
 [restBasicAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-Basic-Auth
 [restBasicAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Basic-Auth
