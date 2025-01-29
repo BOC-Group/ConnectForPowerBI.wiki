@@ -40,7 +40,7 @@
 </p>
 
 4. **Enable OAuth 2.0 for ADOIT/ADONIS**:  
-    OAuth 2.0 is turned off by default in ADOIT/ADONIS. If you want to use OAuth 2.0 for Authentication, you need to enable OAuth 2.0 and create a client.
+    OAuth 2.0 is turned off by default in ADOIT/ADONIS. If you want to use OAuth 2.0 for Authentication, you need to enable it and create a client.
     - To open the Admin Page open a web browser and navigate to the BASE URL of your respective ADOIT/ADONIS installation, which could look as follows: `http://<SERVER_NAME>:<TOMCAT_PORT>/ADONIS14_0/admin.view`.
 
 <p align="center">
