@@ -20,4 +20,4 @@ To get started, please look at the [Example Template User Guide](https://github.
   * ADOIT 15.0 or higher
   * ADONIS 14.0 or higher
   * PowerBI Desktop 2.9 or higher
-* Support: Corrective
+* Support: Self service
