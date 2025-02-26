@@ -18,7 +18,7 @@
 
 <h2 align="center">ADONIS</h2>
 
-* ### [Example Template v4.1][techDocADONIS4_1]
+* ### [Example Template v4.2][techDocADONIS4_2]
 
 
 [home]: https://github.com/BOC-Group/ConnectForPowerBI/wiki
@@ -27,7 +27,7 @@
 [techDocADOIT4_1]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Usage-Example-4.2-4.1
 [techDocADOIT4_0]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-Usage-Example-v4.0
 [legacyConnect]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/%5BLegacy%5D-ADOIT-Connect-for-Power-BI
-[techDocADONIS4_1]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Example-Template
+[techDocADONIS4_2]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Example-Template
 
 [restBasicAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-Basic-Auth
 [restBasicAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Basic-Auth
