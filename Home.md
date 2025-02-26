@@ -13,8 +13,8 @@ To get started, please look at the [Example Template User Guide](https://github.
 * Connect different objects from ADOIT/ADONIS and synchronize those relations.
 
 # Version Information
-* VERSION: 4.1
-* Release Date: 28.11.2024
+* VERSION: 4.2
+* Release Date: 21.02.2025
 * Supported Languages: Every Language
 * Compatibility
   * ADOIT 15.0 or higher
