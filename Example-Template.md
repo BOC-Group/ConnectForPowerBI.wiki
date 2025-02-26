@@ -45,7 +45,7 @@ We offer two different template files for you to choose from, depending on your 
 *Please ensure you download the correct template based on your language preference. This choice will be important later when opening the `.pbit` file, as detailed in section 5, sub-chapter 2 ("Please open the .pbit file you downloaded before.").*
 
 **Note for FR and PL Users**: Unfortunately, we currently do not offer a template in French (FR) or Polish (PL). If you wish to use the template in one of these languages, please use the empty template provided. In this case, you will need to create the visuals, filters, and queries yourself using the preconfigured functions available.
-- You can download the template using the following link: [Template v4.1](https://github.com/BOC-Group/ConnectForPowerBI/releases/download/v4.1.0/Template_v4.1.pbit).
+- You can download the template using the following link: [Template v4.2](https://raw.githubusercontent.com/BOC-Group/ConnectForPowerBI/main/templates/Template%20v4.2.pbit).
 
 *The steps for connecting to the repository remain the same as described below.*
 
