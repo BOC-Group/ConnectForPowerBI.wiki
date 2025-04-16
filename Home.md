@@ -2,7 +2,7 @@
 Connect for Power BI allows beginners and experts to create their own dashboards and work flexibly with ADOIT/ADONIS data.
 
 ## ADOIT
-To get started, please look at the [Usage Example](https://github.com/BOC-Group/ConnectForPowerBI/wiki/Usage-Example-4.1).
+To get started, please look at the [Usage Example](https://github.com/BOC-Group/ConnectForPowerBI/wiki/Usage-Example-4.2-4.1).
 
 ## ADONIS
 To get started, please look at the [Example Template User Guide](https://github.com/BOC-Group/ConnectForPowerBI/wiki/Example-Template).
