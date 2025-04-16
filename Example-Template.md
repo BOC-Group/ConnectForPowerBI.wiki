@@ -67,7 +67,7 @@ We offer two different template files for you to choose from, depending on your 
 2. Please open the .pbit file you downloaded before. You will be presented with the following screen, where you have to add a few parameters to make the template work.
   
     1. **Language Selection**: Choose the language for your data (EN or DE). This step is crucial, as it ensures that the correct template is being used for your language selection. If you choose to use the template in French (FR) or Polish (PL), please ensure you select the appropriate language option. However, please note that the template is not specifically designed for these languages, and errors occur. You will need to adjust the visuals, filters, and queries to align with the language-specific model objects of the chosen language.
-    2. **REST Base URL:** Enter the URL of your ADONIS instance, omitting everything after the last “/”. For example, convert https://myadonis-url/ADONIS16_0/auth.view to https://myadonis-url/ADONIS16_0/.
+    2. **REST Base URL:** Enter the URL of your ADONIS instance, omitting everything after the last “/”. For example, convert https://myadonis-url/ADONIS16_0/auth.view to https://myadonis-url/ADONIS16_0.
     3. **Repository Index:** Select the repository from which you wish to draw data. If you do not typically choose a repository after logging into ADONIS, enter '1'. Otherwise, number your repositories starting from '1' and enter the corresponding index.
     4. **OAuth Authentication (Optional):** For Basic Authentication, set this to 'false' and leave subsequent fields empty. For OAuth, set to 'true' and fill in the following:
         - *OAuthScope:* Specify the scope name as defined in the ADONIS admin toolkit.
