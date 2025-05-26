@@ -35,12 +35,12 @@ Follow the link below to configure your REST settings:
 
 ---
 
-## 4. Download the Template file
+## 4. Download the Template File
 
 We offer two different template files for you to choose from, depending on your language preference:
 
-- **English Template**: [Download EN Template](https://github.com/BOC-Group/ConnectForPowerBI/raw/refs/heads/main/templates/ADONIS/Template%20ADONIS%20EN.pbit)
-- **German Template**: [Download DE Template](https://github.com/BOC-Group/ConnectForPowerBI/raw/refs/heads/main/templates/ADONIS/Template%20ADONIS%20DE.pbit)
+- [Download EN Template](https://github.com/BOC-Group/ConnectForPowerBI/raw/refs/heads/main/templates/ADONIS/Template%20ADONIS%20EN.pbit)
+- [Download DE Template](https://github.com/BOC-Group/ConnectForPowerBI/raw/refs/heads/main/templates/ADONIS/Template%20ADONIS%20DE.pbit)
 
 *Please ensure you download the correct template based on your language preference. This choice will be important later when opening the `.pbit` file, as detailed in section 5, sub-chapter 2 ("Please open the .pbit file you downloaded before.").*
 
@@ -95,10 +95,67 @@ We offer two different template files for you to choose from, depending on your 
 
 5. Once all these steps have been completed, the template should be filled with your data and your data will be visualized in Power BI.
 
-    *Please note that errors may occur if certain objects in the prebuilt template are missing from your repository. You can simply delete the parts that are not functioning as expected.*
+    *Please note that errors may occur if certain objects in the prebuilt template are missing from your repository. You can simply delete the parts that are not functioning as expected. (more information below)*
 
 <p align="center">
   <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/image11.png" alt="Power BI template with ADONIS data">
 </p>
+
+---
+
+## 6. Troubleshooting Loading Errors
+
+If you encounter errors during the data loading process, such as those shown in the screenshots below, they are typically caused by queries referencing objects that do not exist in your ADONIS repository:
+
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/loading_error.PNG" alt="Loading Error - Missing Object">
+</p>
+
+**These errors appear when:**
+- The selected repository does **not include** certain ADONIS object types (e.g., *Organisational Units, Risks*).
+- Queries like `Organisational Units` or `Process_OrgUnit_relation` try to retrieve data from tables that are **empty**, causing errors such as:
+  - `The column 'Column1' of the table wasn't found.`
+  - `There weren't enough elements in the enumeration to complete the operation.`
+
+**Solution**:
+
+1. Open the **Power BI Query Editor** by clicking the **Transform Data** button in the **Home** tab of Power BI Desktop.
+2. Look for the queries and any related ones that triggered the error message:  
+   `The column 'Column1' of the table wasn't found.`
+3. Delete the queries that are not compatible with your repository (e.g., in this case):
+   - `Organisational Units`
+   - `Process_OrgUnit_relation`
+4. Apply the changes and reload the report.
+5. Review and adjust the **dashboard views** and **visuals** that depend on the deleted queries. These will no longer function correctly and may display errors or blank data.
+
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/loading_error_delete_queries.PNG" alt="Loading Error - Delete Query of Missing Object">
+</p>
+
+This ensures that the Power BI template can also be used with repositories that **do not contain every ADONIS object type**, for example, repositories without objects like Organisational Units.
+
+---
+
+### Pre-filled Example Option for Troubleshooting
+
+To help users test and explore the dashboard even if their repository setup is incomplete, we offer a **pre-filled `.pbix` file** based on our demo repository *ADOMoney Bank*. This file includes example data and is ideal for:
+
+- Understanding the layout and structure of the predefined visuals.
+- Demonstrating how different object types are connected.
+- Troubleshooting any setup issues before connecting to your own data source.
+
+You can download the `.pbix` example file here:
+
+- [Download EN Prefilled Example](https://github.com/BOC-Group/ConnectForPowerBI/raw/refs/heads/main/templates/ADONIS/prefilled_examples/Template%20ADONIS%20EN.pbix)
+- [Download DE Prefilled Example](https://github.com/BOC-Group/ConnectForPowerBI/raw/refs/heads/main/templates/ADONIS/prefilled_examples/Template%20ADONIS%20DE.pbix)
+
+---
+
+### Build Custom Dashboards with Predefined Functions
+
+If you are a Power BI expert looking to create your own dashboards, we recommend reviewing the [ADOIT Usage Example](https://github.com/BOC-Group/ConnectForPowerBI/wiki/Usage-Example-4.2-4.1). While this example is based on ADOIT, the same functions can be reused for ADONIS as well.
+
+The template is designed to be **plug-and-play**, as long as your ADONIS repository contains the relevant object types. This makes it easy to customize or extend the visualizations according to your organization's requirements.
+
 
 [restOverview]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/REST-Overview
