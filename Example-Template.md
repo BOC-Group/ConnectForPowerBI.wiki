@@ -112,7 +112,7 @@ If you encounter errors during the data loading process, such as those shown in 
 </p>
 
 **These errors appear when:**
-- The selected repository does **not include** certain ADONIS object types (e.g., *Organisational Units, Risks*).
+- The selected repository is **missing ADONIS object instances for the object types used in the template** (e.g., *Organisational Units, Risks*).
 - Queries like `Organisational Units` or `Process_OrgUnit_relation` try to retrieve data from tables that are **empty**, causing errors such as:
   - `The column 'Column1' of the table wasn't found.`
   - `There weren't enough elements in the enumeration to complete the operation.`
@@ -132,7 +132,7 @@ If you encounter errors during the data loading process, such as those shown in 
   <img src="/BOC-Group/ConnectForPowerBI/wiki/images/atk/loading_error_delete_queries.PNG" alt="Loading Error - Delete Query of Missing Object">
 </p>
 
-This ensures that the Power BI template can also be used with repositories that **do not contain every ADONIS object type**, for example, repositories without objects like Organisational Units.
+This ensures that the Power BI template can still be used with repositories that **do not contain object instances for all ADONIS object types** used in the template. For example, when there are no instances of objects like Organisational Units.
 
 ---
 
