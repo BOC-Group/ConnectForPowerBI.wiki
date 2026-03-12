@@ -37,7 +37,7 @@ This is the straightforward method where you use your existing ADOIT/ADONIS cred
 
 To enable Basic Authentication for your users, please refer to one of these guides corresponding to your product and the version you are using:
 
-* [ADOIT 17.x.x & ADONIS 16.x.x][restBasicAuthWebATK]
+* [ADOIT 17.0 or later & ADONIS 16.0 or later][restBasicAuthWebATK]
 * [[Legacy] ADOIT 15.x.x and 16.x.x][restBasicAuthATK]
 * [[Legacy] ADONIS 14.x.x and 15.x.x][restBasicAuthATK]
 
@@ -46,7 +46,7 @@ To enable OAuth 2.0 for your users, please refer to one of these guides correspo
 
 Note: If you want to update your data from PowerBI Service (Microsoft cloud) instead of PowerBI Desktop, you cant choose this option.
 
-* [ADOIT 17.x.x & ADONIS 16.x.x][restOAuthWebATK]
+* [ADOIT 17.0 or later & ADONIS 16.0 or later][restOAuthWebATK]
 * [[Legacy] ADOIT 15.x.x and 16.x.x][restOAuthATK]
 * [[Legacy] ADONIS 14.x.x and 15.x.x][restOAuthATK]
 
