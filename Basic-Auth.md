@@ -2,7 +2,7 @@
 
 ### 1. Prerequisites
 
-*ADOIT 17.x.x or ADONIS 16.x.x must be installed.*
+*ADOIT 17.0+ or ADONIS 16.0+ must be installed.*
 
 **The following description is done using ADONIS 16.0.**
 
