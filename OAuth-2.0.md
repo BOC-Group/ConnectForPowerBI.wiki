@@ -32,7 +32,7 @@
       1. Enable **Standard RESTful Services globally** to use the authenticated REST API.
       2. Go to **OAuth 2.0** and click on checkbox **Enable OAuth 2.0**.
       3. Enable all Repository scenarios as shown in.
-      4. Click **Add Scopes** and add a new scope. Leave *IP constraints* empty and add a *name*. (e. g. REST_READ). Click **Next** and pick at least 1 Technical User for the Scope. Then **Save** in the bottom-right corner.
+      4. Click **Add Scopes** and add a new scope. Leave *IP constraints* empty and add a *name*. (e. g. REST_READ). Click **Next** and assign an appropriate Technical User to the scope. Then **Save** in the bottom-right corner.
       5. Under **Cache path**, click **Enable HATEOAS links**.
       6. After checking all checkboxes click on **Save** to save your changes.
 
