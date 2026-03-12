@@ -2,7 +2,7 @@
 
 ### 1. Prerequisites
 
-*ADOIT 17.x.x or ADONIS 16.x.x must be installed.*
+*ADOIT 17.0+ or ADONIS 16.0+ must be installed.*
 
 **The following description is done using ADONIS 16.0.**
 
@@ -42,7 +42,7 @@
 
 **Note:** *Make sure to **restart** the Application Server **before** you open ADOIT/ADONIS in the Web Client for the next step.*
 
-4. **Enable Basic Authentication for ADOIT/ADONIS**:
+4. **Enable OAuth 2.0 for ADOIT/ADONIS**:
 
     **ADOIT 17.0 / ADONIS 16.1 and higher:** Return to the Home page of the Administration Page and select **Authentication** under *Product Configuration & License* section.
 
