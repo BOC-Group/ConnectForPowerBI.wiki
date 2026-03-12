@@ -6,9 +6,9 @@
 
 * ### [Overview][rest]
 * ### [Basic Auth][restBasicAuthWebATK]
-* ### [OAuth][restOAuthWebATK]
+* ### [OAuth 2.0][restOAuthWebATK]
 * ### [[Legacy] Basic Auth][restBasicAuthATK]
-* ### [[Legacy] OAuth][restOAuthATK]
+* ### [[Legacy] OAuth 2.0][restOAuthATK]
 
 
 <h2 align="center">ADOIT</h2>
@@ -31,5 +31,5 @@
 
 [restBasicAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-Basic-Auth
 [restBasicAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Basic-Auth
-[restOAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-OAuth
-[restOAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/OAuth
+[restOAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-OAuth-2.0
+[restOAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/OAuth-2.0
