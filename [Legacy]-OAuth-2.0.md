@@ -30,7 +30,7 @@
     - Further, enable all scenarios as shown in Figure 4.
     - Then Click **Add Scope** and add a new scope.
       - *Leave IP constraints empty and add a name (e. g. REST_READ).*
-      - Also pick at least 1 Technical User for the Scope.
+      - Assign an appropriate Technical User to the scope.
     - Once everything is complete, proceed by clicking on **OK** to save your changes.
 
     *Make sure to restart the Application Server before you open ADOIT/ADONIS in the Web Client for the next step.*
