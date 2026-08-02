@@ -32,11 +32,10 @@
 
    1. Enable **Standard RESTful Services globally** to use the authenticated REST API.
    2. Go to **OAuth 2.0** and select **Enable OAuth 2.0**.
-   3. Enable the Repository scenarios required for reading and searching repository data.
-   4. Enable **Metamodel read APIs** under the Metamodel scenarios. The connector needs metamodel access to build its class navigation and attribute/relation mapping tables.
-   5. No Client Credentials scope or technical user is required. The connector uses Authorization Code Flow and the permissions of the user who signs in from Power BI.
-   6. Under **Cache path**, keep **Enable HATEOAS links** enabled.
-   7. Click **Save**.
+   3. Enable the Repository scenarios required for reading and searching repository data AND Enable **Metamodel read APIs** under the Metamodel scenarios. The connector needs metamodel access to build its class navigation and attribute/relation mapping tables.
+   4. No Client Credentials scope or technical user is required. The connector uses Authorization Code Flow and the permissions of the user who signs in from Power BI. You dont need to delete an existing scope.
+   5. Under **Cache path**, keep **Enable HATEOAS links** enabled.
+   6. Click **Save**.
 
 <p align="center">
   <img src="/BOC-Group/ConnectForPowerBI/wiki/images/webatk/OAuth 2.0_1.png" alt="Configure Standard RESTful services for OAuth 2.0">
