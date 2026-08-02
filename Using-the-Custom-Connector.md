@@ -150,9 +150,13 @@ Provide:
 
 Invoke and load the result, then create relationships from the bridge table's IDs to the `ID` columns in the two class tables.
 
-> **IMAGE PLACEHOLDER — Relation function:** Add a screenshot of the Load Relation Table parameter form.
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/using-7.0.png" alt="Enter source class, relation, target class, and direction in Load Relation Table" width="85%">
+</p>
 
-> **IMAGE PLACEHOLDER — Power BI model:** Add a Model view screenshot showing two class tables connected through the relation/bridge table.
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/using-7.1.png" alt="Connect two class tables through the generated relation bridge table in Power BI Model view" width="90%">
+</p>
 
 ## 8. Refresh and change credentials
 

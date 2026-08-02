@@ -9,8 +9,6 @@ The custom connector is distributed as `BOCADONISADOITConnector.mez`. Install it
 3. Download `BOCADONISADOITConnector.mez`.
 4. Keep only one active copy/version of this connector in the Power BI custom connector folder.
 
-> **IMAGE PLACEHOLDER — Release download:** Add a screenshot of the GitHub release assets with `BOCADONISADOITConnector.mez` highlighted.
-
 ## 2. Locate the Power BI custom connector folder
 
 The connector belongs in the current user's Documents folder:
@@ -28,7 +26,9 @@ Join-Path $documents 'Power BI Desktop\Custom Connectors'
 
 Create the `Custom Connectors` folder if it does not exist, then copy `BOCADONISADOITConnector.mez` into it.
 
-> **IMAGE PLACEHOLDER — Connector folder:** Add a File Explorer screenshot showing `BOCADONISADOITConnector.mez` in the correct `Custom Connectors` folder.
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/install-2.png" alt="BOCADONISADOITConnector.mez in the Power BI Desktop Custom Connectors folder" width="100%">
+</p>
 
 ## 3. Allow the connector in Power BI Desktop
 
@@ -40,7 +40,9 @@ Create the `Custom Connectors` folder if it does not exist, then copy `BOCADONIS
 
 We aim to make this step unnecessary in the future by making this Connector Microsoft certified.
 
-> **IMAGE PLACEHOLDER — Data Extensions security:** Add a screenshot showing the Power BI **Security → Data Extensions** setting.
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/install-3.png" alt="Allow custom data extensions in the Power BI Desktop security settings" width="95%">
+</p>
 
 Microsoft documents the folder and security setting in [Connector extensibility in Power BI](https://learn.microsoft.com/power-bi/connect-data/desktop-connector-extensibility).
 
@@ -50,7 +52,9 @@ Microsoft documents the folder and security setting in [Connector extensibility 
 2. Search for `BOC`, `ADONIS`, or `ADOIT`.
 3. Verify that **BOC ADONIS/ADOIT Connector** appears.
 
-> **IMAGE PLACEHOLDER — Get Data dialog:** Add a screenshot showing **BOC ADONIS/ADOIT Connector** in the Get Data dialog.
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/install-4.png" alt="BOC ADONIS/ADOIT Connector in the Power BI Get Data dialog" width="80%">
+</p>
 
 Continue with [Load data in Power BI](Using-the-Custom-Connector).
 

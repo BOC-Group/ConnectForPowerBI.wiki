@@ -11,8 +11,6 @@ The connector provides a Navigator in Power BI. Report authors can select a repo
 3. In Power BI Desktop, the author selects **BOC ADONIS/ADOIT Connector**, enters the product base URL, and signs in with their normal product account.
 4. The author uses the Navigator and its functions to [select and load data](Using-the-Custom-Connector).
 
-> **IMAGE PLACEHOLDER — Process overview:** Add a simple overview showing: Download `.mez` → install connector → Get Data → OAuth login → select repository/class → Load or Transform Data.
-
 ## Authentication and security
 
 This process supports OAuth 2.0 Authorization Code Flow only. The connector is registered as a public client and uses PKCE with `S256`; it does not contain or request a client secret. REST requests run in the context of the user who signs in, so Power BI can only read repositories and content available to that user.
