@@ -36,9 +36,16 @@ Do not append `auth.view`, `main.view`, `/oauth2/`, or `/rest/4.0/`. If the prod
 2. Sign in on the product login page with your normal user account.
 3. Complete the configured login method, such as Standard, IDM, or SAML authentication.
 4. Approve access for the Power BI client when the consent page appears.
+5. After the login succeeded, click **Next** in the bottom right.
 
 
-> **IMAGE PLACEHOLDER — Product sign-in:** Add a screenshot of the product login page without credentials.
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/using-3.0.png" alt="Sign in to ADOIT from the Power BI OAuth window" width="95%">
+</p>
+
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/using-3.1.png" alt="Allow the Power BI OAuth client to access ADOIT resources" width="95%">
+</p>
 
 ## 4. Understand the Navigator
 
@@ -58,7 +65,9 @@ A_DESCRIPTION, A_VALID_FROM, RC_IS_APPLICATION_OWNER
 
 If the repository contains no object of that class, the preview returns an informational message instead of a missing-column error.
 
-> **IMAGE PLACEHOLDER — Repository class function:** Add a screenshot showing a repository, a readable class name, the comma-separated A/R input, and **Invoke**.
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/using-4.0.png" alt="Select a readable class function and enter comma-separated attributes and relations" width="70%">
+</p>
 
 ### Relation and Attribute Names
 
@@ -71,13 +80,42 @@ Use this folder when you do not know a customer's configured technical attribute
 3. Copy its **Technical Name**.
 4. Paste it into the class function's comma-separated input.
 
-> **IMAGE PLACEHOLDER — A/R mapping:** Add a screenshot showing the Kind, Technical Name, and Display Name columns in an `- A/R` table.
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/using-4.1.png" alt="Look up attribute and relation technical names in a class A/R table" width="90%">
+</p>
 
 ### Functions
 
 Contains reusable functions for technical classes, relation tables, repository/class discovery, notebook field discovery, and saved searches. See the [Function reference](Functions) for all parameters.
 
-## 5. Load a class table
+## 5. Load a saved search (new and recommended)
+
+> **New and recommended:** Use saved searches with the new search experience in ADOIT. This workflow is also planned for ADONIS when the new search experience becomes available there.
+
+1. Obtain the saved search ID in either of these ways:
+   - Open **Functions → List Saved Searches**, enter a repository ID if necessary, select a scope (`ALL`, `OWN`, or `PUBLISHED`), invoke the function, and copy the **Saved Search ID**.
+   - Alternatively, open the saved-search panel in ADONIS/ADOIT and copy the saved search ID there.
+2. Open **Functions → Execute Saved Search**.
+3. Paste the saved search ID.
+4. Optionally enter a repository ID and additional comma-separated attributes or relations.
+5. Keep **Include saved-query columns** set to `true` to include the columns configured in the saved search.
+6. Invoke and load the result.
+
+The connector requests results in pages of up to 1,000 rows and combines all pages automatically. Its output starts with `ID`, `Type`, and `Name`, followed by the saved and additionally requested attributes and relations.
+
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/using-5.0.png" alt="Choose a repository and scope in the List Saved Searches function" width="85%">
+</p>
+
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/using-5.1.png" alt="Copy the Saved Search ID from the list of available saved searches" width="100%">
+</p>
+
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/using-5.2.png" alt="Enter the saved search ID and optional additional fields in Execute Saved Search" width="85%">
+</p>
+
+## 6. Load a class table
 
 The normal, repository-first workflow is:
 
@@ -92,11 +130,13 @@ The normal, repository-first workflow is:
 
 Requesting only required fields reduces REST response size, refresh time, and server load.
 
-> **IMAGE PLACEHOLDER — Class preview:** Add a screenshot showing a result table with `ID`, `Type`, and `Name` first and additional fields after them.
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/using-6.png" alt="Enter comma-separated attributes and relations before invoking a class table" width="85%">
+</p>
 
 Power BI creates an M query for the invoked function. You can later reopen Power Query and edit the comma-separated argument in the formula bar or Advanced Editor to add or remove fields.
 
-## 6. Load a relation table
+## 7. Load a relation table
 
 Use **Functions → Load Relation Table** when the Power BI model needs a bridge table between two classes.
 
@@ -113,23 +153,6 @@ Invoke and load the result, then create relationships from the bridge table's ID
 > **IMAGE PLACEHOLDER — Relation function:** Add a screenshot of the Load Relation Table parameter form.
 
 > **IMAGE PLACEHOLDER — Power BI model:** Add a Model view screenshot showing two class tables connected through the relation/bridge table.
-
-## 7. Load a saved search
-
-1. Open **Functions → List Saved Searches**.
-2. Enter a repository ID if necessary and select a scope: `ALL`, `OWN`, or `PUBLISHED`.
-3. Invoke the function and copy the **Saved Search ID**.
-4. Open **Functions → Execute Saved Search**.
-5. Paste the saved search ID.
-6. Optionally enter a repository ID and additional comma-separated attributes or relations.
-7. Keep **Include saved-query columns** set to `true` to include the columns configured in the saved search.
-8. Invoke and load the result.
-
-The connector requests results in pages of up to 1,000 rows and combines all pages automatically. Its output starts with `ID`, `Type`, and `Name`, followed by the saved and additionally requested attributes and relations.
-
-> **IMAGE PLACEHOLDER — Saved search list:** Add a screenshot showing List Saved Searches and the Saved Search ID column.
-
-> **IMAGE PLACEHOLDER — Execute saved search:** Add a screenshot showing the Execute Saved Search parameters and a flattened result preview.
 
 ## 8. Refresh and change credentials
 
