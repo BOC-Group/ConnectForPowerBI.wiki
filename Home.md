@@ -22,7 +22,7 @@ Basic Authentication, OAuth Client Credentials, technical-user scopes, and the o
 ## Requirements
 
 - Power BI Desktop on Windows.
-- An ADONIS or ADOIT version that supports REST 4.0 and OAuth 2.0 Authorization Code Flow for public clients with PKCE `S256`.
+- An ADONIS (16.0+) or ADOIT (17.0+) version that supports REST 4.0 and OAuth 2.0 Authorization Code Flow for public clients with PKCE `S256`.
 - A configured OAuth client and enabled REST read scenarios.
 - A product user with access to the required repositories and objects.
 
