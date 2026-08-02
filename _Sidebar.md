@@ -3,4 +3,3 @@
 * [Configure OAuth 2.0](OAuth-2.0)
 * [Load data in Power BI](Using-the-Custom-Connector)
 * [Functions](Functions)
-* [REST and authentication overview](REST-Overview)

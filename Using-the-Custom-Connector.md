@@ -4,12 +4,18 @@ This guide starts after an administrator has [configured OAuth 2.0](OAuth-2.0) a
 
 ## 1. Open the connector
 
-1. Start Power BI Desktop.
+1. Start Power BI Desktop and open an existing report or create a blank one.
 2. Select **Home → Get data → More**.
 3. Search for `BOC`, `ADONIS`, or `ADOIT`.
-4. Select **BOC ADONIS/ADOIT Connector** and choose **Connect**.
+4. Select **BOC ADONIS/ADOIT Connector**.
 
-> **IMAGE PLACEHOLDER — Select connector:** Add a screenshot showing **BOC ADONIS/ADOIT Connector** selected in Get Data.
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/using-1.0.png" alt="Open the complete Get Data dialog in Power BI" width="70%">
+</p>
+
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/using-1.1.png" alt="Select BOC ADONIS/ADOIT Connector in the Get Data dialog" width="85%">
+</p>
 
 ## 2. Enter the connection parameters
 
@@ -20,18 +26,17 @@ Enter:
 
 Do not append `auth.view`, `main.view`, `/oauth2/`, or `/rest/4.0/`. If the product is installed below a path, keep that product path and end the URL at its root.
 
-> **IMAGE PLACEHOLDER — Connection parameters:** Add a screenshot of the Base URL and Client ID dialog with non-production example values.
+<p align="center">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/powerbi/using-2.png" alt="Enter the Base URL and optional Client ID, then sign in with OAuth" width="95%">
+</p>
 
 ## 3. Sign in
 
-1. Select **Sign in** or **Connect** when Power BI displays the OAuth credentials page.
+1. Select **Sign in** when Power BI displays the OAuth credentials page.
 2. Sign in on the product login page with your normal user account.
 3. Complete the configured login method, such as Standard, IDM, or SAML authentication.
-4. Approve access for the Power BI client if a consent page appears.
+4. Approve access for the Power BI client when the consent page appears.
 
-Do not choose Basic Authentication and do not enter a technical-user client secret. The connector supports OAuth only.
-
-> **IMAGE PLACEHOLDER — OAuth credentials:** Add a screenshot showing the Power BI OAuth sign-in action.
 
 > **IMAGE PLACEHOLDER — Product sign-in:** Add a screenshot of the product login page without credentials.
 

@@ -44,4 +44,3 @@ Basic Authentication, OAuth Client Credentials, technical-user scopes, and the o
 - [Configure OAuth 2.0](OAuth-2.0)
 - [Load data in Power BI](Using-the-Custom-Connector)
 - [Function reference](Functions)
-- [REST and authentication overview](REST-Overview)
