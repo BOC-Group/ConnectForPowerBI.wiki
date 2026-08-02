@@ -1,61 +1,47 @@
-### Security
-<table>
-  <tr>
-    <th>Basic Auth</th>
-    <th>OAuth 2.0 (client credentials)</th>
-  </tr>
-  <tr>
-    <td><b>MUST</b> be used with HTTPS</td>
-    <td><b>MUST</b> be used with HTTPS</td>
-  </tr>
-  <tr>
-    <td>Username & Password is stored <b>encrypted</b> on the users machine</td>
-    <td>ID & Secret is stored in <b>plain text</b> in the .pbix file</td>
-  </tr>
-</table>
+# REST and authentication overview
 
-### Scope
-<table>
-  <tr>
-    <th>Basic Auth</th>
-    <th>OAuth 2.0 (client credentials)</th>
-  </tr>
-  <tr>
-    <td>Queries are executed through the <b>user</b></td>
-    <td>Queries are execute throught the <b>technical user</b> of the scope</td>
-  </tr>
-  <tr>
-    <td>Can only access objects his <b>user</b> is authorized to</td>
-    <td>Can only access objects the <b>technical user</b> is authorized to</td>
-  </tr>
-</table>
+The Power BI custom connector uses the ADONIS/ADOIT REST 4.0 API and OAuth 2.0 Authorization Code Flow.
 
-When configuring ADOIT/ADONIS for ConnectForPowerBI, you have two user-friendly authentication options to choose from. Let’s look at what these options are and how you can set them up:
+## Supported process
 
-### Option 1: Basic Authentication
-This is the straightforward method where you use your existing ADOIT/ADONIS credentials to log in. It's simple and efficient, especially if you are familiar with the interface of ADOIT or ADONIS.
+| Area | Current connector process |
+|---|---|
+| Authentication | OAuth 2.0 Authorization Code Flow |
+| Client type | Public client |
+| PKCE | `S256` |
+| User context | The interactively signed-in product user |
+| Client ID | `PowerBIID` by default; configurable in the Power BI connection dialog |
+| Redirect URI | `https://oauth.powerbi.com/views/oauthredirect.html` |
+| Client secret | Not used |
+| REST version | 4.0 |
+| Transport | HTTPS required |
 
-To enable Basic Authentication for your users, please refer to one of these guides corresponding to your product and the version you are using:
+Basic Authentication and OAuth Client Credentials are not supported by the custom connector process documented in this wiki.
 
-* [ADOIT 17.0 or later & ADONIS 16.0 or later][restBasicAuthWebATK]
-* [[Legacy] ADOIT 15.x.x and 16.x.x][restBasicAuthATK]
-* [[Legacy] ADONIS 14.x.x and 15.x.x][restBasicAuthATK]
+## Request flow
 
-### Option 2: OAuth 2.0 (client credentials flow)
-To enable OAuth 2.0 for your users, please refer to one of these guides corresponding to your product and the version you are using:
+1. Power BI opens the product `/oauth2/authorize` endpoint.
+2. The user signs in and grants access to the configured public client.
+3. The connector exchanges the authorization code through `/oauth2/token`, including the PKCE verifier.
+4. The connector sends REST 4.0 requests with the returned bearer token.
+5. The product applies the signed-in user's normal repository and content permissions.
 
-Note: If you want to update your data from PowerBI Service (Microsoft cloud) instead of PowerBI Desktop, you cant choose this option.
+> **IMAGE PLACEHOLDER — OAuth/REST sequence:** Add a sequence diagram showing Power BI Desktop, the OAuth endpoints, the user login, and the REST 4.0 API.
 
-* [ADOIT 17.0 or later & ADONIS 16.0 or later][restOAuthWebATK]
-* [[Legacy] ADOIT 15.x.x and 16.x.x][restOAuthATK]
-* [[Legacy] ADONIS 14.x.x and 15.x.x][restOAuthATK]
+## Required REST access
 
-### Disclaimer
-The template and instructions are provided "as is" and "as available," with BOC-Group assuming no liability for the information provided herein. Users are responsible for configuring communication and authentication between Power BI and ADOIT/ADONIS in compliance with their organization’s guidelines and security requirements. We strongly advise consulting with IT and security professionals to verify compatibility and safeguard sensitive information.
+Enable the product's Standard RESTful Services globally and allow the OAuth method to use the necessary read scenarios:
 
-In case one considers OAuth 2.0 authentication to work with the template Microsoft recommends that the Data Connectors should not use confidential secrets in their OAuth 2.0 flows, as users may inspect the extension or network traffic to learn the secret. You can learn more [here](https://learn.microsoft.com/en-us/power-query/handling-authentication).
+- Repository read APIs.
+- Repository search APIs.
+- Metamodel read APIs.
 
-[restBasicAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-Basic-Auth
-[restBasicAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/Basic-Auth
-[restOAuthATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/[Legacy]-OAuth
-[restOAuthWebATK]: https://github.com/BOC-Group/ConnectForPowerBI/wiki/OAuth
+Only enable additional scenarios when a concrete report requires them. The connector is designed for reading data and does not require repository write APIs for its standard functions.
+
+## Security notes
+
+- Use HTTPS so credentials, authorization codes, and access tokens are encrypted in transit.
+- The connector's results are limited by the signed-in user's permissions.
+- Install custom connectors only from a trusted release source.
+
+For setup instructions, see [Configure OAuth 2.0](OAuth-2.0). For current product-specific protocol documentation, see the [BOC Developer Portal](https://developer.boc-group.com/).

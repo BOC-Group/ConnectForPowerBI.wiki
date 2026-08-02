@@ -1,142 +1,96 @@
-# ConnectForPowerBI Documentation
+# Function reference
 
-This document explains every function available for users of ConnectForPowerBI. Each function is designed to request data from ADOIT/ADONIS in a way that best fits your reporting needs in PowerBI.
+The connector exposes end-user functions through the Power BI Navigator. Select a function, fill in its form, and choose **Invoke**. Power BI generates the M query automatically.
 
-## Table of Contents
+## Repository class functions
 
-- [getObject](#getobjectobjectname-as-text-langindependentattributes-as-list-langdependentattributes-as-list)
-- [getObjectWithName](#getobjectwithnameobjectname-as-text-langindependentattributes-as-list-langdependentattributes-as-list)
-- [getObjectWithNameDelimiter](#getobjectwithnamedelimiterobjectname-as-text-langindependentattributes-as-list-langdependentattributes-as-list-optional-delimiter-as-text)
-- [getRelationTable](#getrelationtableobjecta-as-text-relationname-as-text-objectb-as-text)
-- [getRelationTableIncoming](#getrelationtableincomingobjecta-as-text-relationname-as-text-objectb-as-text)
-- [getRelationTableOutgoing](#getrelationtableoutgoingobjecta-as-text-relationname-as-text-objectb-as-text)
+Under **Repositories → selected repository**, every visible, non-abstract class is presented as a function using the class's readable display name.
 
----
+| Parameter | Description |
+|---|---|
+| Attributes and relations | Comma-separated technical names such as `A_DESCRIPTION, A_VALID_FROM, RC_REALIZATION` |
 
-## getObject(objectName as text, langIndependentAttributes as list, langDependentAttributes as list)
+`NAME` is always requested, and `ID` is added automatically. The result begins with `ID`, `Type`, and `Name`, followed by the requested attributes and relations. Multiple values and relation targets are combined with `; `.
 
-**Description:**  
-This function requests a single type of object from ADOIT/ADONIS, similar to a search operation. Relation attributes are resolved to the IDs of their recipients.
+Use the matching table under **Relation and Attribute Names** to find the technical names accepted by the function.
 
-**Parameters:**
+## Functions folder
 
-1. **objectName**  
-   - *Type:* text  
-   - *Description:* The language-independent name of your object (e.g., `"C_APPLICATION_COMPONENT"` to request "Application Components").
+| Function | Purpose |
+|---|---|
+| Load Class by Technical Name | Load a technical or hidden class using comma-separated attribute/relation names |
+| Load Relation Table | Build a bridge table between a source class and target class |
+| List Available Repositories | List repository IDs and readable repository names |
+| List Saved Searches | List saved searches available in a repository |
+| Execute Saved Search | Execute a saved search with automatic paging |
+| List Available Classes | List visible, non-abstract metamodel classes |
+| List Class Notebook A/R | Recursively list fields exposed in a class notebook |
 
-2. **langIndependentAttributes**  
-   - *Type:* list  
-   - *Description:* A list of language-independent attribute names to include (e.g., `{"NAME", "A_DESCRIPTION"}` to request the name and description). It is best practice to only request necessary attributes to avoid long processing times.
+## Load Class by Technical Name
 
-3. **langDependentAttributes**  
-   - *Type:* list  
-   - *Description:* A list of language-dependent attribute names (e.g., `{"Name", "Description"}`). Including entries here typically results in significantly longer processing times, so it is recommended to use language-independent attributes instead.
+Use this when a class is not shown below a repository, for example because it is technical or hidden.
 
----
+| Parameter | Required | Description |
+|---|---:|---|
+| Technical class name | Yes | Metamodel name such as `C_APPLICATION_COMPONENT` |
+| Attributes and relations | Yes | Comma-separated technical names |
+| Repository ID | No | Defaults to the first available repository |
 
-## getObjectWithName(objectName as text, langIndependentAttributes as list, langDependentAttributes as list)
+The output follows the same `ID`, `Type`, `Name`, then fields layout as repository class functions.
 
-**Description:**  
-This function requests a single type of object from ADOIT/ADONIS, with relation attributes resolved to the names of the recipients. When a relation involves two or more endpoints, PowerBI will automatically duplicate the row to account for each relation.
+## Load Relation Table
 
-**Parameters:**
+Builds a relation/bridge table suitable for creating relationships in Power BI's Model view.
 
-1. **objectName**  
-   - *Type:* text  
-   - *Description:* The language-independent name of your object (e.g., `"C_APPLICATION_COMPONENT"`).
+| Parameter | Required | Description |
+|---|---:|---|
+| Source class | Yes | Technical source class name |
+| Relation | Yes | Technical relation name |
+| Target class | Yes | Technical target class name |
+| Direction | No | `BOTH` (default), `INCOMING`, or `OUTGOING` |
+| Repository ID | No | Defaults to the first available repository |
 
-2. **langIndependentAttributes**  
-   - *Type:* list  
-   - *Description:* A list of language-independent attribute names to include (e.g., `{"NAME", "A_DESCRIPTION"}`). Only include needed attributes to optimize performance.
+## List Available Repositories
 
-3. **langDependentAttributes**  
-   - *Type:* list  
-   - *Description:* A list of language-dependent attribute names (e.g., `{"Name", "Description"}`). It is best to avoid using these unless absolutely necessary due to performance concerns.
+Takes no parameters. Returns the exact **Repository ID** values accepted by repository-aware functions together with readable repository names.
 
----
+Use this function when the wanted repository is not the first repository available to the signed-in user.
 
-## getObjectWithNameDelimiter(objectName as text, langIndependentAttributes as list, langDependentAttributes as list, optional delimiter as text)
+## List Saved Searches
 
-**Description:**  
-This function behaves like `getObjectWithName` but concatenates the names of relation endpoints into a single string, separated by a specified delimiter.
+| Parameter | Required | Description |
+|---|---:|---|
+| Repository ID | No | Defaults to the first available repository |
+| Scope | No | `ALL` (default), `OWN`, or `PUBLISHED` |
 
-**Parameters:**
+The result includes repository ID, saved search ID, name, description, owner, and publication status.
 
-1. **objectName**  
-   - *Type:* text  
-   - *Description:* The language-independent name of your object (e.g., `"C_APPLICATION_COMPONENT"`).
+## Execute Saved Search
 
-2. **langIndependentAttributes**  
-   - *Type:* list  
-   - *Description:* A list of language-independent attribute names to include (e.g., `{"NAME", "A_DESCRIPTION"}`). Use only necessary attributes for efficient processing.
+| Parameter | Required | Description |
+|---|---:|---|
+| Saved search ID | Yes | Copy from **List Saved Searches**; surrounding `{}` are accepted |
+| Repository ID | No | Defaults to the first available repository |
+| Additional attributes | No | Comma-separated technical attribute names |
+| Additional relations | No | Comma-separated technical relation names |
+| Include saved-query columns | No | `true` by default; `false` returns only explicitly added fields plus identity fields |
 
-3. **langDependentAttributes**  
-   - *Type:* list  
-   - *Description:* A list of language-dependent attribute names (e.g., `{"Name", "Description"}`). It is recommended to keep this list empty.
+The connector always requests `NAME`, automatically adds `ID`, retrieves up to 1,000 rows per REST call, follows the total hit count, and combines all pages. The output begins with `ID`, `Type`, and `Name`; all saved and additional attributes/relations follow as flattened columns.
 
-4. **delimiter (optional)**  
-   - *Type:* text  
-   - *Description:* An optional string to separate the names of relation endpoints in the resulting concatenated string.
+## List Available Classes
 
----
+Takes no parameters. Returns visible, non-abstract classes from the metamodel. Use it to discover class technical names.
 
-## getRelationTable(objectA as text, relationName as text, objectB as text)
+## List Class Notebook A/R
 
-**Description:**  
-This function creates a relation table linking two specified object types. Each row consists of an ID from object type A and an ID from object type B that are related by the specified relation.
+| Parameter | Required | Description |
+|---|---:|---|
+| Technical class name | Yes | The class whose notebook should be inspected |
 
-**Parameters:**
+The function recursively parses notebook groups and returns the attribute/relation technical names exposed for that class.
 
-1. **objectA**  
-   - *Type:* text  
-   - *Description:* The language-independent name of the first object type (e.g., `"C_APPLICATION_COMPONENT"`).
+## Performance guidance
 
-2. **relationName**  
-   - *Type:* text  
-   - *Description:* The name of the relation connecting the objects.
-
-3. **objectB**  
-   - *Type:* text  
-   - *Description:* The language-independent name of the second object type.
-
----
-
-## getRelationTableIncoming(objectA as text, relationName as text, objectB as text)
-
-**Description:**  
-This function creates a relation table similar to `getRelationTable`, but it only displays **incoming** relations for the first object (objectA). Use this function when you are interested only in relationships where objectA is the recipient.
-
-**Parameters:**
-
-1. **objectA**  
-   - *Type:* text  
-   - *Description:* The language-independent name of the first object type. This object will only display incoming relations.
-
-2. **relationName**  
-   - *Type:* text  
-   - *Description:* The name of the relation connecting the objects.
-
-3. **objectB**  
-   - *Type:* text  
-   - *Description:* The language-independent name of the second object type.
-
----
-
-## getRelationTableOutgoing(objectA as text, relationName as text, objectB as text)
-
-**Description:**  
-This function creates a relation table similar to `getRelationTable`, but it only displays **outgoing** relations for the first object (objectA). Use this function when you are interested only in relationships where objectA is the source.
-
-**Parameters:**
-
-1. **objectA**  
-   - *Type:* text  
-   - *Description:* The language-independent name of the first object type. This object will only display outgoing relations.
-
-2. **relationName**  
-   - *Type:* text  
-   - *Description:* The name of the relation connecting the objects.
-
-3. **objectB**  
-   - *Type:* text  
-   - *Description:* The language-independent name of the second object type.
+- Request only the attributes and relations used by the report.
+- Prefer one class query with a small field set over loading all possible columns.
+- Use a relation table for many-to-many reporting relationships rather than expanding several high-cardinality relations into one class table.
