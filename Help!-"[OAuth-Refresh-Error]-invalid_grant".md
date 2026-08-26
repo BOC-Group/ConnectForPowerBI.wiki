@@ -34,4 +34,5 @@ To prevent the token conflict from reoccurring, force Power BI to load tables se
 4. Scroll to **Parallel loading of tables** and select **One (disable parallel loading)**.
 5. Click **OK** and save your file.
 
-<img alt="2026-08-26_14h14_27" src="https://github.com/user-attachments/assets/e7d825d4-1cce-44e2-b0a6-d038c4cbe515" />
+<img alt="2026-08-26_16h02_05" src="https://github.com/user-attachments/assets/544ca06d-4951-49f5-a60f-45be837d0e75" />
+
