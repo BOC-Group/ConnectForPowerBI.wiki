@@ -162,6 +162,11 @@ Invoke and load the result, then create relationships from the bridge table's ID
 
 Use **Home → Refresh** to retrieve current data with the saved connection credentials.
 
+Refreshing will inevitably bring you to this PowerBI issue: [OAuth Refresh Error] invalid_grant"
+<img width="712" height="282" alt="image" src="https://github.com/user-attachments/assets/0ba51002-06f5-4725-8583-acdb6449fd02" />
+
+For steps on how to circumvent this, please visit: [Help! "[OAuth Refresh Error] invalid_grant"](Help!-"[OAuth-Refresh-Error]-invalid_grant")
+
 To change the account, base URL, or client ID:
 
 1. Go to **File → Options and settings → Data source settings**.
