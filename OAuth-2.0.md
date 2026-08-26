@@ -68,7 +68,8 @@ Enable **OAuth 2.0 clients** in the **OAuth 2.0** tab and click **Create**. Conf
 After adding the OAuth 2.0 client, click **Save** in the top-right corner.
 
 <p align="center">
-  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/webatk/OAuth 2.0_2.png" alt="Configure OAuth 2.0 client">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/webatk/OAuth 2.0_4.png" alt="Configure OAuth 2.0 client" width="45%">
+  <img src="/BOC-Group/ConnectForPowerBI/wiki/images/webatk/OAuth 2.0_5.png" alt="Configure OAuth 2.0 client" width="45%">
 </p>
 
 The connector uses OAuth 2.0 Authorization Code Flow with PKCE `S256`. Every REST request is executed with the repository permissions of the user who signs in from Power BI.
