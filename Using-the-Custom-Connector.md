@@ -188,7 +188,7 @@ This guide covers Power BI Desktop. Refreshing a custom connector through Power 
 
 The selected repository may contain no instances of that class, or the signed-in user may not have permission to read them. The connector returns an informational preview for an empty class.
 
-### An attribute or relation name is rejected
+### An attribute or relation name is rejected 
 
 Use the matching table in **Relation and Attribute Names** and copy the technical name exactly. Customer-specific metamodels can rename or add fields.
 
